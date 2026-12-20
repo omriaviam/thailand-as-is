@@ -1453,19 +1453,29 @@ TAI.christmas = {
         }
       ],
       "hoursText": "24.12 · 09:45",
-      "priceText": "המלון לא פרסם מחיר כניסה",
+      "priceText": "ארוחת בוקר ב־1,294.70 ฿ לאדם או ארוחת ערב חג המולד ב־2,942.50 ฿ לאדם. בשתי הארוחות ילדים בגילי 6–12 משלמים חצי מחיר.",
       "venue": "The Tent, SALA Chaweng Beach Resort",
       "mapsUrl": [
         "https://www.google.com/maps/search/?api=1&query=The+Tent+Chaweng+Samui"
       ],
       "detail": "https://www.salahospitality.com/samui-chaweng/happenings/christmas-new-year-events/",
-      "copyHe": "סנטה מגיע מהים על אופנוע ים ומביא מתנות לחוף של מסעדת The Tent בצ׳אוונג.",
-      "tipHe": "מגיעים מחוץ למלון? מומלץ לוודא מראש שהכניסה אפשרית.",
+      "copyHe": "סנטה מגיע על אופנוע ים לחוף של מסעדת The Tent בצ׳אוונג ומביא איתו מתנות.",
+      "tipHe": "האירוע מיועד לאורחי המלון. אם אתם לנים במקום אחר, תוכלו להצטרף בהזמנה מראש של אחת משתי הארוחות דרך המלון.",
       "expiresAt": "2026-12-24T09:46:00+07:00",
       "displayStatus": "listed",
-      "accessUnconfirmed": true,
+      "accessUnconfirmed": false,
       "dateUnconfirmed": false,
       "free": false,
+      "menus": [
+        {
+          "label": "תפריט הבוקר",
+          "url": "https://www.salahospitality.com/samui-chaweng/wp-content/uploads/sites/12/2026/07/SALA-Chaweng-Breakfast-Menu.pdf"
+        },
+        {
+          "label": "תפריט ערב חג המולד",
+          "url": "https://drive.google.com/file/d/1TgynfFnjbxTrOdZ5nWcsV_WYxlSMb0F3/view"
+        }
+      ],
       "photos": [
         {
           "file": "08-jet",

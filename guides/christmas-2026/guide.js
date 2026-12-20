@@ -133,6 +133,7 @@
         <p>${mixed(e.copyHe)}</p>
         <dl><dt>מתי</dt><dd>${mixed(e.hoursText)}</dd><dt>מחיר</dt><dd>${mixed(e.priceText)}</dd></dl>
         <p class="tip">${mixed(e.tipHe)}</p>
+        ${e.menus?`<div class="menus">${e.menus.map(menu=>external(menu.url,esc(menu.label))).join('')}</div>`:''}
         <div class="actions">${e.mapsUrl.map((url,i)=>external(url,icon('map')+(e.mapsUrl.length===1?'ניווט':i?'לטיילת':'לקניון'),'map')).join('')}
         ${e.poolDetail?external(e.poolDetail,'מסיבת הבריכה'+arrow,'btn'):''}
         ${e.detail&&!shared?external(e.detail,(e.poolDetail?'הופעת הלילה':id==='33'||id==='25'?'להזמנה':id==='30'?'פרטים (PDF)':'פרטים')+arrow,'btn'):''}</div>
