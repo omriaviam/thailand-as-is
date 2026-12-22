@@ -877,6 +877,35 @@ TAI.christmas = {
       ]
     },
     {
+      "id": "38",
+      "destination": "chiang-mai",
+      "name": "Charming Chiang Mai Flower Festival",
+      "category": "extra",
+      "dates": [
+        {
+          "from": "2026-11-27",
+          "to": "2027-01-03",
+          "start": "07:30",
+          "end": "23:00"
+        }
+      ],
+      "hoursText": "עד 3.1.2027 כולל · כל יום 07:30–23:00",
+      "priceText": "הכניסה חינם",
+      "venue": "Chiang Mai PAO Park",
+      "mapsUrl": [
+        "https://www.google.com/maps/search/?api=1&query=18.8351106,98.9641906&query_place_id=ChIJF8lHWak72jARZTinQIAwQy4"
+      ],
+      "detail": "https://www.timeout.com/chiang-mai/things-to-do/see-chiang-mai-in-full-bloom-at-the-charming-chiang-mai-flower-festival",
+      "copyHe": "בפסטיבל הפרחים של צ׳יאנג מאי מטיילים בין סחלבים וערוגות של פרחי חורף וטועמים מנות מצפון תאילנד בדוכני האוכל. אחרי השקיעה הגנים מוארים ועל מסך של מים מוקרן מופע אור וקול.",
+      "tipHe": "כדאי להגיע בסביבות 17:00 כדי לראות את הפרחים באור יום ולהישאר למופע הראשון ב־18:30. מופעים נוספים מתקיימים ב־19:30, ב־20:30 וב־21:30.",
+      "expiresAt": null,
+      "displayStatus": "listed",
+      "accessUnconfirmed": false,
+      "dateUnconfirmed": false,
+      "free": true,
+      "photos": []
+    },
+    {
       "id": "30",
       "destination": "chiang-mai",
       "name": "Christmas Glow – MAI The Sky Bar",
