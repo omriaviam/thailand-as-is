@@ -162,6 +162,18 @@
         </div></section>`
     }).join('')||
       `<p class="empty wrap">${key==='all'?'אירועי החג ביעד הזה הסתיימו.':'לא נמצאו אירועים מתאימים. <button class="btn" data-key="all">לכל האירועים</button>'}</p>`
+    const {shortcut,label}=document.body.dataset
+    if(shortcut){
+      const actions=$('.intro .actions')
+      actions.querySelector('.shortcut')?.remove()
+      if(document.getElementById(shortcut)){
+        const link=document.createElement('a')
+        link.className='btn shortcut'
+        link.href='#'+shortcut
+        link.textContent=label
+        actions.append(link)
+      }
+    }
     const anchor=location.hash.slice(1)
     if(/^event-\d\d$/.test(anchor)&&!document.getElementById(anchor))
       $('.notice').textContent='האירוע המבוקש אינו זמין בתצוגה הנוכחית.'
