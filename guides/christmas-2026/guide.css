@@ -146,6 +146,9 @@ dd{margin:0}
 .menus+.actions{margin-top:8px}
 .map{border-radius:999px;border:1px solid var(--slate);color:var(--slate-ink);padding-inline:20px}
 .extra{background:var(--stone)}
+#event-38 .pair{grid-template-columns:1fr 1fr}
+#event-38 figure{margin:0}
+#event-38 .photo{aspect-ratio:1}
 [data-city="bangkok"] .extra{background:var(--city);color:#fff}
 [data-city="bangkok"] .extra :is(h2,dt,.tip,.place,figcaption,.map){color:#fff;border-color:var(--gold)}
 [data-city="bangkok"] .extra .btn{background:#fff;color:var(--city)}

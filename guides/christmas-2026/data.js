@@ -903,7 +903,38 @@ TAI.christmas = {
       "accessUnconfirmed": false,
       "dateUnconfirmed": false,
       "free": true,
-      "photos": []
+      "photos": [
+        {
+          "file": "38-flowers",
+          "type": "photo-frame",
+          "altHe": "פרפר זהוב בין פרחי ענק מוארים בפסטיבל הפרחים בצ׳יאנג מאי",
+          "year": 2026,
+          "focalPoint": "50% 54%",
+          "placement": "feature",
+          "w": 1080,
+          "h": 1430,
+          "widths": [
+            480,
+            800,
+            1080
+          ]
+        },
+        {
+          "file": "38-tree",
+          "type": "photo-frame",
+          "altHe": "מבקרים ליד עץ מקושט באורות זהב וטורקיז בפסטיבל הפרחים",
+          "year": 2026,
+          "focalPoint": "50% 60%",
+          "placement": "feature",
+          "w": 1080,
+          "h": 1920,
+          "widths": [
+            480,
+            800,
+            1080
+          ]
+        }
+      ]
     },
     {
       "id": "30",
