@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thailand As Is · דף הבית</title>
+<meta name="claude:search" content="אב־טיפוס לדף הבית של בלוג טיולים אישי על תאילנד: תמונה ברוחב מלא עם קצה גלי, כרטיסי מדריך בעיצוב כרטיס עלייה, היכרות אישית, מפת אזורים לפי חודש, השוואת תמונות ברוחב מלא, משפט עריכתי, תמונות במסך מלא ופוטר אורגני.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Gveret+Levin&family=Rubik:wght@400;500&family=Varela+Round&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared/base.css">
+<style>
+/* ===== Design system =====
+   Colour: white page, warm stone bands and muted earth accents taken from the
+   Along Dusty Roads palette (stone #E5E3DC, clay #C08F74, khaki #877857, slate #495A58).
+   Type: Fredoka = geometric, square Hebrew for headings and numbers.
+         Varela Round = rounded Hebrew for labels, lead text and the second voice.
+         Gveret Levin = handwriting: the "as is" of the logo and the first line of the personal card.
+         Rubik = body text.
+   Boundaries: straight everywhere, organic only on the hero photo and the footer. */
+:root{
+  --bg:#fff;--ink:#2b2723;--muted:#6b645c;--line:rgba(43,39,35,.13);
+  --stone:#f4f1eb;--stone-2:#e9e5dd;--greige:#dad2c4;--sage-deep:#59675e;--sand:#efe8df;
+  --clay:#b98466;--clay-ink:#8a5a40;--terra:#b4573a;--khaki:#877857;--khaki-ink:#655a40;--slate:#495a58;--slate-ink:#3a4846;
+  --accent-ink:#8a5a40;
+  --font-head:'Fredoka',sans-serif;--font-round:'Varela Round',sans-serif;--font-hand:'Gveret Levin',cursive;--font-body:'Rubik',sans-serif;
+  --wrap:1240px;--gap:clamp(96px,11vw,160px);
+  --r-north:#a8735a;--r-isan:#9a8452;--r-central:#495a58;--r-east:#7d8a6a;--r-andaman:#557a7c;--r-gulf:#6c8494
+}
+body{font-size:17px;line-height:1.7}
+h1,h2,h3{font-family:var(--font-head);font-weight:600;line-height:1.15;letter-spacing:0}
+h2{font-size:clamp(34px,4.2vw,52px)}
+.kicker{font:400 15px/1.4 var(--font-round);color:var(--clay-ink);margin-bottom:14px}
+.lede{font:400 clamp(17px,1.4vw,19px)/1.7 var(--font-round);color:var(--muted);max-width:46ch;margin-top:16px}
+section{position:relative;padding-block:var(--gap)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 24px;border-radius:999px;background:var(--clay-ink);color:#fff;text-decoration:none;font:500 16px/1 var(--font-head);transition:background-color .2s,transform .1s}
+.btn:hover{background:#744831}.btn:active{transform:scale(.98)}
+
+/* ===== Header ===== */
+.hd{position:fixed;inset:0 0 auto;z-index:30;color:#fff;transition:background-color .25s,color .25s,box-shadow .25s}
+.hd.scrolled{background:rgba(255,255,255,.97);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.hd .wrap{display:flex;align-items:center;gap:28px;min-height:76px}
+.logo{direction:ltr;display:flex;align-items:baseline;gap:9px;text-decoration:none;font:600 23px/1 var(--font-head);letter-spacing:-.005em}
+.logo .r{font:400 36px/.7 var(--font-hand);color:#efc3a6;letter-spacing:.01em;transform:translateY(1px)}
+.hd.scrolled .logo .r{color:var(--terra)}
+.nav{display:flex;gap:30px;margin-inline-start:auto}
+.nav a{text-decoration:none;font:500 16px/1 var(--font-head);padding-block:12px;border-bottom:2px solid transparent;transition:border-color .2s}
+.nav a:hover{border-color:currentColor}
+.ig{display:inline-grid;place-items:center;width:44px;height:44px}
+.menu{display:none;width:44px;height:44px;border:0;background:none;margin-inline-start:auto;cursor:pointer;color:inherit}
+.menu span,.menu span::before,.menu span::after{display:block;width:22px;height:2px;border-radius:2px;background:currentColor;position:relative;transition:transform .2s,background-color .2s}
+.menu span::before,.menu span::after{content:"";position:absolute}.menu span::before{top:-7px}.menu span::after{top:7px}
+.open .menu span{background:transparent}.open .menu span::before{transform:translateY(7px) rotate(45deg)}.open .menu span::after{transform:translateY(-7px) rotate(-45deg)}
+@media (max-width:820px){
+  .menu{display:block}.ig{display:none}
+  .hd.open{background:#fff;color:var(--ink)}
+  .nav{position:fixed;inset:76px 0 auto;flex-direction:column;gap:0;background:#fff;color:var(--ink);padding:8px 20px 28px;box-shadow:0 20px 30px rgba(43,39,35,.12);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .2s,transform .2s,visibility .2s}
+  .nav a{font:600 26px/1 var(--font-head);padding-block:18px;border-bottom:1px solid var(--line)}
+  .open .nav{opacity:1;visibility:visible;transform:none}
+}
+
+/* ===== Hero: full-bleed photo, the first of two organic edges ===== */
+.hero{padding:0;height:min(63svh,600px);min-height:420px;color:#fff;display:flex;align-items:flex-end}
+.hero-ph{position:absolute;inset:0;margin:0}
+.hero-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 100%}
+.hero-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(255deg,rgba(32,27,22,.6) 0%,rgba(32,27,22,.22) 45%,rgba(32,27,22,0) 70%),linear-gradient(180deg,rgba(32,27,22,.35),rgba(32,27,22,0) 30%)}
+.hero-ph .tmp{inset-block-end:auto;top:96px;inset-inline-start:auto;inset-inline-end:20px}
+.hero .wrap{position:relative;z-index:2;padding-top:92px;padding-bottom:clamp(64px,7.5vw,108px)}
+.hero h1{font-size:clamp(44px,min(6.4vw,10svh),96px);line-height:1.02}
+.hero p{font:400 clamp(17px,1.5vw,20px)/1.55 var(--font-round);max-width:34ch;margin-top:18px;opacity:.95}
+.pop{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:22px;font:400 15px var(--font-round)}
+.pop button{min-height:42px;padding:8px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.55);background:rgba(255,255,255,.08);color:#fff;cursor:pointer;font:400 15px var(--font-round);transition:background-color .2s,color .2s}
+.pop button:hover{background:#fff;color:var(--ink)}
+.hero-edge{position:absolute;inset-inline:0;bottom:-2px;width:100%;height:clamp(56px,9vw,140px);display:block;color:#fff;z-index:3;pointer-events:none}
+@media (max-width:820px){.hero{height:59svh;min-height:460px}.hero .wrap{padding-bottom:16vw}}
+
+/* ===== Guides: boarding-pass tickets ===== */
+.guides{padding-top:clamp(48px,6vw,88px)}
+.tickets{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;margin-top:52px}
+.tk{--c:var(--r-central);position:relative;display:grid;grid-template-columns:minmax(0,1fr) 168px;background:#fff;border-radius:16px;box-shadow:0 0 0 1px var(--line),0 18px 40px -18px rgba(43,39,35,.28);text-decoration:none;color:var(--ink);transition:transform .25s,box-shadow .25s}
+.tk-main{grid-column:1/-1}
+@media (hover:hover){.tk:hover{transform:translateY(-3px);box-shadow:0 0 0 1px var(--line),0 24px 48px -18px rgba(43,39,35,.34)}}
+.tk-part{display:flex;flex-direction:column;min-width:0}
+.tk-top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 22px;background:var(--c);color:#fff;border-start-start-radius:16px;font:400 13px/1.3 var(--font-round)}
+.tk-top b{font:500 13px/1 var(--font-head);letter-spacing:.08em;direction:ltr}
+.tk-body{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:24px;padding:22px}
+.tk-sm .tk-body{grid-template-columns:minmax(0,120px) minmax(0,1fr);gap:18px}
+.tk-ph{margin:0;position:relative;aspect-ratio:1;border-radius:10px;overflow:hidden}
+.tk-ph img{width:100%;height:100%;object-fit:cover}
+.route{display:flex;align-items:center;gap:14px}
+.route .pt small{display:block;font:400 12px/1.4 var(--font-round);color:var(--muted)}
+.route .pt b{display:block;font:600 clamp(26px,3vw,40px)/1 var(--font-head)}
+.route .pt span{font:400 13px/1.4 var(--font-round);color:var(--muted)}
+.route svg{flex:1;min-width:60px;height:28px;color:var(--c)}
+.tk-sm .route .pt b{font-size:24px}
+.tk h3{font:500 clamp(20px,2vw,25px)/1.3 var(--font-head);margin-top:16px}
+.tk dl{display:grid;grid-template-columns:repeat(3,minmax(0,auto));justify-content:start;gap:8px 32px;margin:18px 0 0;padding-top:14px;border-top:1px dashed var(--line)}
+.tk dt{font:400 12px/1.4 var(--font-round);color:var(--muted)}
+.tk dd{margin:2px 0 0;font:500 16px/1.3 var(--font-head);white-space:nowrap}
+.tk-stub{position:relative;border-inline-start:2px dashed rgba(43,39,35,.18);padding:22px 18px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:16px;text-align:center;background:var(--stone);border-start-end-radius:16px;border-end-end-radius:16px}
+.tk-stub::before,.tk-stub::after{content:"";position:absolute;inset-inline-start:-13px;width:24px;height:24px;border-radius:50%;background:var(--bg);box-shadow:inset 0 0 0 1px var(--line)}
+.tk-stub::before{top:-12px}.tk-stub::after{bottom:-12px}
+.tk-stub small{font:400 12px var(--font-round);color:var(--muted)}
+.tk-stub .no{font:600 34px/1 var(--font-head);color:var(--c);direction:ltr}
+.bars{width:100%;height:52px;color:var(--ink);opacity:.85}
+.tk-stub .go{display:inline-flex;align-items:center;gap:6px;min-height:44px;font:500 15px var(--font-head);color:var(--c)}
+.tk-main .tk-stub .go{background:var(--clay-ink);color:#fff;border-radius:999px;padding:10px 18px}
+@media (max-width:900px){
+  .tickets{grid-template-columns:1fr;gap:24px}
+  .tk{grid-template-columns:1fr}
+  .tk-body,.tk-sm .tk-body{grid-template-columns:96px minmax(0,1fr);gap:16px;padding:18px}
+  .tk-main .tk-body{grid-template-columns:1fr}
+  .tk-main .tk-ph{aspect-ratio:16/10}
+  .tk-stub{border-inline-start:0;border-top:2px dashed rgba(43,39,35,.18);flex-direction:row;padding:14px 18px;border-start-end-radius:0;border-end-start-radius:16px}
+  .tk-stub::before,.tk-stub::after{top:-13px;bottom:auto}
+  .tk-stub::before{inset-inline-start:-12px}.tk-stub::after{inset-inline-start:auto;inset-inline-end:-12px}
+  .bars{width:84px;height:40px}
+  .tk dl{grid-template-columns:1fr 1fr}.tk dl div:first-child{grid-column:1/-1}
+}
+
+/* ===== About: the Polkadot Passport structure, measured at 1440px =====
+   1080px row. Photo 480x600, 96px in from the row edge. Text card 510x596,
+   34px lower than the photo and overlapping it by 79px. Under both, 29px down,
+   a full-row white box with a 10px top rule in the card colour and three stats.
+   Sizes use container units so the proportions hold at every width. */
+.about{padding-top:calc(var(--gap) * .6)}
+.ab-wrap{max-width:1080px;margin-inline:auto;container-type:inline-size}
+.ab{display:flex;align-items:flex-start}
+.ab figure{flex:none;width:44.45cqw;height:55.55cqw;margin:0;margin-inline-start:8.9cqw;position:relative;overflow:hidden}
+.ab figure img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.ab .card{flex:none;width:47.2cqw;min-height:55.2cqw;margin-top:3.15cqw;margin-inline-start:-7.3cqw;background:var(--slate);color:#fff;padding:3.7cqw 3.7cqw;position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;box-shadow:0 18px 40px -24px rgba(43,39,35,.45)}
+.ab h2{font-size:clamp(28px,3.05cqw,34px);color:#fff}
+.ab .t-hand{font:400 clamp(28px,3cqw,34px)/1.25 var(--font-hand);color:#ecd3bf;margin-top:18px}
+.ab .t{margin-top:14px;color:rgba(255,255,255,.92);font-size:17px;line-height:1.85;text-align:justify}
+.ab .t-end{margin-top:14px;font:400 17px/1.75 var(--font-round);color:#fff}
+.ab .btn{margin-top:26px;background:var(--clay);color:#fff}
+.ab .btn:hover{background:var(--clay-ink)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:2.7cqw;background:#fff;border-top:10px solid var(--slate);box-shadow:0 14px 40px -12px rgba(43,39,35,.18);padding:72px 24px 64px;text-align:center}
+.stats b{display:block;font:600 clamp(40px,5cqw,56px)/1 var(--font-head);color:var(--slate)}
+.stats b.empty{color:#c9c1b4}
+.stats span{display:block;margin-top:12px;font:400 15px/1.4 var(--font-round);color:var(--muted)}
+.stats em{display:block;margin-top:4px;font-style:normal;font:400 12px/1.4 var(--font-round);color:var(--clay-ink)}
+@media (max-width:760px){
+  .ab{display:block}
+  .ab figure{width:100%;height:auto;aspect-ratio:4/5;margin:0}
+  .ab .card{width:auto;min-height:0;margin:-64px 0 0;margin-inline-start:20px;padding:32px 24px}
+  .stats{margin-top:28px;padding:36px 12px 32px}
+  .stats span{font-size:13px}
+}
+
+/* ===== Map: stone band, month buttons, photo-filled region, postcard ===== */
+.mapsec{background:var(--stone)}
+.months{display:flex;flex-wrap:wrap;gap:6px;margin-top:30px}
+.months button{min-width:52px;min-height:44px;padding:0 10px;border:1px solid rgba(43,39,35,.2);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer;font:400 15px var(--font-round);transition:background-color .2s,color .2s,border-color .2s}
+.months button:hover{border-color:var(--ink)}
+.months button[aria-pressed=true]{background:var(--slate);border-color:var(--slate);color:#fff}
+.inseason{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:18px;min-height:56px}
+.inseason .lbl{font:400 14px var(--font-round);color:var(--muted);margin-inline-end:4px}
+.rc{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:4px 14px 4px 4px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;font:500 15px var(--font-head);transition:border-color .2s,box-shadow .2s}
+.rc img{width:40px;height:40px;object-fit:cover;border-radius:8px}
+.rc .tmp{display:none}
+.rc:hover{border-color:rgba(43,39,35,.35)}
+.rc[aria-pressed=true]{border-color:var(--slate);box-shadow:inset 0 0 0 1px var(--slate)}
+.snote{font:400 13px var(--font-round);color:var(--muted);margin-top:6px}
+.mapgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,80px);align-items:start;margin-top:40px}
+.mapbox{width:100%;max-width:430px;justify-self:center}
+.map-svg .rg-base{fill:#ddd5c7;stroke:var(--stone);stroke-width:1.4}
+.map-svg .rg.season .rg-base{fill:#c7b99f}
+.map-svg .rg.off .rg-base{fill:#ebe6dd;stroke:#b5aa98;stroke-width:1;stroke-dasharray:3 3}
+.map-svg .rg:hover .rg-base{fill:#b8a888}
+.map-svg .rg-photo{stroke:#fff;stroke-width:1.6}
+.pin circle{fill:var(--clay-ink)}.pin .pulse{stroke:var(--clay-ink)}
+.pin.is-demo circle{fill:#fff;stroke:var(--slate);stroke-width:1.5}
+.post{position:sticky;top:100px}
+.pc{background:#fff;color:var(--ink);padding:12px 12px 0;border-radius:6px;box-shadow:0 0 0 1px var(--line),0 24px 50px -22px rgba(43,39,35,.35);position:relative}
+.pc .mp-img{margin:0;position:relative;aspect-ratio:16/10;border-radius:3px;overflow:hidden}
+.pc .mp-img img{width:100%;height:100%;object-fit:cover;animation:fade .45s ease both}
+.pc .postmark{position:absolute;top:-22px;inset-inline-start:-18px;width:96px;height:96px;color:var(--clay-ink);z-index:2}
+.pc-body{padding:20px 10px 24px}
+.pc-en{font:400 13px var(--font-round);color:var(--muted)}
+.pc-name{font:600 clamp(30px,3vw,40px)/1.1 var(--font-head);color:var(--c,var(--ink))}
+.pc-season{display:inline-flex;align-items:center;gap:8px;margin-top:10px;font:400 14px var(--font-round);padding:6px 12px;border-radius:999px;background:#e9ebdf;color:#4b5534}
+.pc-season::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.pc-season.off{background:#f2e7df;color:var(--clay-ink)}
+.pc-line{margin-top:10px;color:var(--muted)}
+.mp-list{list-style:none;padding:0;margin:14px 0 0;border-top:1px solid var(--line)}
+.mp-list a{display:flex;align-items:center;gap:8px;min-height:52px;text-decoration:none;border-bottom:1px solid var(--line);font:500 16px/1.3 var(--font-head)}
+.mp-list a span:first-child{flex:1}
+.mp-list a:hover{color:var(--clay-ink)}
+.pc-note{margin-top:10px;font:400 13px var(--font-round);color:var(--muted)}
+@media (max-width:900px){.mapgrid{grid-template-columns:1fr}.post{position:static}.mapbox{max-width:300px}}
+
+/* ===== Compare: large headline, then a full-width photo pair ===== */
+.asis .head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:10px clamp(28px,5vw,80px);align-items:end}
+.asis .kicker{margin-bottom:8px}
+.asis .ttl{grid-column:1/-1}
+.asis h2{font:600 clamp(40px,6.2vw,92px)/1 var(--font-head)}
+.asis .sub{font:400 clamp(22px,2.2vw,32px)/1.25 var(--font-round);color:var(--clay-ink)}
+.asis .head .lede{margin:0;font:400 16px/1.6 var(--font-body);max-width:40ch;padding-bottom:4px}
+.asis .full{margin:clamp(20px,2.4vw,30px) 0 0;width:100%}
+/* heading + photo fit one screen under the 76px header */
+.asis .cmp{height:clamp(300px,calc(100svh - 340px),740px)}
+.asis .cmp-lab{top:22px}
+.asis .full figcaption{margin-top:14px;font:400 15px var(--font-round);color:var(--muted)}
+@media (max-width:900px){.asis .head{grid-template-columns:1fr}}
+
+/* ===== A. Editorial statement ===== */
+.say{background:var(--sage-deep);color:#fff;text-align:center;padding-block:calc(var(--gap) * 1.05)}
+.say .boat{display:block;width:clamp(170px,18vw,240px);height:auto;margin:0 auto 36px;color:#c9d3c4}
+.say blockquote{margin:0 auto;max-width:980px}
+.say .l1{font:500 clamp(40px,5.6vw,80px)/1.12 var(--font-head);color:#fff}
+.say .l2{font:400 clamp(22px,2.5vw,34px)/1.5 var(--font-round);color:#e3e8df;margin-top:22px}
+.say .by{margin-top:34px;font:400 15px var(--font-round);color:rgba(255,255,255,.78)}
+
+/* ===== Gallery: the Salt in Our Hair row (measured at 1440px) =====
+   Cards 318x424 (3:4), 12px apart, 14px corners, a soft dark gradient from the
+   bottom with a bold title and a small line under it. Here the row bleeds to
+   both screen edges and slides sideways with the vertical scroll. */
+.gal{padding-bottom:0;overflow:hidden}
+.gal .kicker{font:400 14px/1.4 var(--font-round);color:var(--clay-ink);margin-bottom:6px}
+.gal h2{font-size:clamp(30px,2.7vw,38px)}
+.gal-box{margin-top:20px;overflow:hidden}
+.gal-track{display:flex;gap:12px;width:max-content;padding-inline:max(20px,calc((100% - var(--wrap)) / 2));will-change:transform}
+.g{flex:none;position:relative;margin:0;width:clamp(240px,22.1vw,318px);aspect-ratio:3/4;border-radius:14px;overflow:hidden}
+.g img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.g::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(24,20,16,.45) 20%,rgba(24,20,16,0) 70%);pointer-events:none}
+@media (hover:hover){.g:hover img{transform:scale(1.04)}}
+.g figcaption{position:absolute;inset-inline:18px;bottom:18px;z-index:2;color:#fff}
+.g figcaption b{display:block;font:600 22px/1.15 var(--font-head)}
+.g figcaption span{display:block;margin-top:4px;font:400 14px/1.35 var(--font-round);opacity:.95}
+.g .tmp{inset-block-end:auto;top:12px;z-index:3}
+@media (max-width:700px){.g{width:68vw}}
+
+/* ===== D. Footer: Salt-style composition, the second organic edge ===== */
+.ft{position:relative;background:var(--sand);color:var(--ink);padding-block:clamp(40px,5vw,64px) 28px;margin-top:var(--gap)}
+.ft-edge{position:absolute;inset-inline:0;bottom:calc(100% - 1px);width:100%;height:clamp(40px,6vw,90px);display:block;color:var(--sand);pointer-events:none}
+.ft a{color:inherit}
+.ft-top{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(28px,5vw,72px);align-items:center}
+.ft h2{font-size:clamp(38px,4.6vw,60px)}
+.ft-top p{margin-top:12px;max-width:44ch;font:400 17px/1.7 var(--font-round);color:var(--muted)}
+.follow{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;background:#fff;border-radius:20px;padding:26px 20px 22px;text-decoration:none;box-shadow:0 0 0 1px var(--line);transition:box-shadow .2s,transform .2s}
+.follow:hover{transform:translateY(-2px);box-shadow:0 0 0 1px var(--line),0 16px 34px -16px rgba(43,39,35,.3)}
+.follow img{width:132px;height:132px;border-radius:50%;object-fit:cover;margin-bottom:10px}
+.follow b{font:600 24px/1.2 var(--font-head)}
+.follow span{display:inline-flex;align-items:center;gap:6px;font:400 14px var(--font-round);color:var(--muted)}
+.ft-mid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1.4fr);gap:28px;margin-top:clamp(44px,5vw,64px)}
+.ft-mid h3{font:600 22px/1 var(--font-head);margin-bottom:16px}
+.ft-mid ul{list-style:none;margin:0;padding:0}
+.ft-mid .two{columns:2;column-gap:24px}
+.ft-mid li a,.ft-mid li button{display:inline-block;padding-block:6px;text-decoration:none;background:none;border:0;color:inherit;font:400 17px/1.4 var(--font-body);cursor:pointer;text-align:start}
+.ft-mid li a:hover,.ft-mid li button:hover{color:var(--clay-ink)}
+.brand{display:flex;flex-direction:column;align-items:flex-end;gap:14px}
+.brand .mark{direction:ltr;display:flex;align-items:baseline;gap:.3em;font:600 clamp(32px,3.4vw,44px)/1 var(--font-head);color:var(--ink);white-space:nowrap}
+.brand .mark span{font:400 1.55em/.7 var(--font-hand);color:var(--terra)}
+.socials{display:flex;gap:8px}
+.socials a{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px var(--line)}
+.ft-bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font:400 13px/1.5 var(--font-round);color:var(--muted)}
+@media (max-width:900px){
+  .ft-top{grid-template-columns:1fr}
+  .follow{flex-direction:row;text-align:start;gap:16px;padding:16px}.follow img{width:84px;height:84px;margin:0}
+  .ft-mid{grid-template-columns:1fr 1fr}.ft-mid > div:first-child{grid-column:1/-1}
+  .brand{grid-column:1/-1;flex-direction:row;justify-content:space-between;align-items:center}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">דילוג לתוכן</a>
+
+<header class="hd" data-header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Thailand As Is, לראש הדף"><span lang="en">Thailand</span><span class="r" lang="en">as is</span></a>
+    <nav class="nav" data-panel aria-label="ראשי"></nav>
+    <a class="ig" href="https://www.instagram.com/omri.aviam/" target="_blank" rel="noopener" aria-label="אינסטגרם @omri.aviam"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor"/></svg></a>
+    <button class="menu" data-menu aria-expanded="false" aria-label="תפריט"><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <figure class="hero-ph" data-img="khaosok-boat.jpg" data-eager></figure>
+    <div class="wrap">
+      <h1>תאילנד,<br>כמו שהיא</h1>
+      <p>מדריכים מהשטח, מקומות שלא מופיעים בברושורים, וכל מה שלמדתי בדרך.</p>
+      <div class="pop"><span>אזורים:</span><button type="button" data-go="central">בנגקוק</button><button type="button" data-go="north">הצפון</button><button type="button" data-go="andaman">חוף אנדמן</button><button type="button" data-go="gulf">איי המפרץ</button></div>
+    </div>
+    <svg class="hero-edge" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true"><path d="M0 140V92C180 54 330 40 520 70s360 62 560 22c150-30 260-84 360-80V140z" fill="currentColor"/></svg>
+  </section>
+
+  <section class="guides" id="guides">
+    <div class="wrap">
+      <div data-reveal>
+        <h2>מדריכים מהשטח</h2>
+        <p class="lede">כל מדריך הוא כרטיס לדרך: איך מגיעים, מתי יוצאים, כמה זה עולה, ומה כדאי לדעת לפני.</p>
+      </div>
+      <div class="tickets" id="tickets" data-reveal></div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap"><div class="ab-wrap" data-reveal><div class="ab" id="aboutStage"></div><div class="stats" id="stats"></div></div></div>
+  </section>
+
+  <section class="mapsec" id="map">
+    <div class="wrap">
+      <div data-reveal>
+        <h2>לאן ומתי בתאילנד?</h2>
+        <p class="lede">בחרו חודש, והמפה תראה איפה העונה הכי טובה. לחצו על אזור כדי לראות מה כתבתי עליו.</p>
+        <div class="months" id="months" role="group" aria-label="חודש הנסיעה"></div>
+        <div class="inseason" id="inseason" aria-live="polite"></div>
+        <p class="snote">עונות לדוגמה. ייקבעו לפי מקורות מאומתים.</p>
+      </div>
+      <div class="mapgrid">
+        <div class="mapbox" id="mapbox"></div>
+        <div class="post"><div class="pc" id="pc" aria-live="polite"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="asis">
+    <div class="wrap head" data-reveal>
+      <div class="ttl">
+        <p class="kicker">ככה זה באמת</p>
+        <h2 id="cmpTitle"></h2>
+      </div>
+      <p class="sub" id="cmpSub"></p>
+      <p class="lede">גללו או גררו את הקו. בכל מדריך תמצאו גם את התמונה מהשטח, לא רק את הזווית היפה.</p>
+    </div>
+    <figure class="full"><div id="cmp"></div><figcaption class="wrap" id="cmpCap"></figcaption></figure>
+  </section>
+
+  <!-- A. Editorial statement -->
+  <section class="say" aria-label="המשפט שמאחורי האתר">
+    <div class="wrap" data-reveal>
+      <svg class="boat" viewBox="0 0 220 96" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M26 58h140c12 0 22-12 30-36"/>
+        <path d="M26 58l8 10c40 5 96 5 134-2 12-3 22-20 28-44"/>
+        <path d="M196 22c5 5 5 11 1 16"/>
+        <path d="M66 58V40M124 58V40M58 40c22-8 52-8 74 0"/>
+        <path d="M34 58L12 42M12 42l-5-3"/>
+        <path d="M8 82c22-5 44 5 66 0s44-5 66 0 44 5 70 0"/>
+      </svg>
+      <blockquote>
+        <p class="l1">לא הגרסה מהפרסומות.</p>
+        <p class="l2">תאילנד כמו שהיא, עם הטוב, העמוס והמפתיע.</p>
+      </blockquote>
+      <p class="by">עמרי, Thailand As Is</p>
+    </div>
+  </section>
+
+  <!-- Gallery that slides sideways with the vertical scroll -->
+  <section class="gal" data-drift aria-label="תאילנד בתמונות">
+    <div class="wrap" data-reveal>
+      <p class="kicker">רגעים מהדרך</p>
+      <h2>תאילנד בתמונות</h2>
+    </div>
+    <div class="gal-box"><div class="gal-track" data-drift-track id="gal"></div></div>
+  </section>
+</main>
+
+<!-- D. Footer -->
+<footer class="ft">
+  <svg class="ft-edge" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90V30C240 6 520 0 820 14s470 40 620 30v46z" fill="currentColor"/></svg>
+  <div class="wrap">
+    <div class="ft-top">
+      <div>
+        <h2>נתראה בדרך</h2>
+        <p>עוד תמונות, סרטונים ועדכונים מהדרך מחכים באינסטגרם.</p>
+      </div>
+      <a class="follow" href="https://www.instagram.com/omri.aviam/" target="_blank" rel="noopener"><img src="assets/img/own-omri.jpg" alt="עמרי"><span style="display:block"><b>עקבו אחריי</b><br><span>באינסטגרם <bdi lang="en">@omri.aviam</bdi></span></span></a>
+    </div>
+    <div class="ft-mid">
+      <div><h3>אזורים</h3><ul class="two" id="ftRegions"></ul></div>
+      <div><h3>באתר</h3><ul><li><a href="#guides">מדריכים</a></li><li><a href="#map">מפה ועונות</a></li><li><a href="#about">עליי</a></li></ul></div>
+      <div><h3>קשר</h3><ul><li><a href="https://www.instagram.com/omri.aviam/" target="_blank" rel="noopener">אינסטגרם</a></li></ul></div>
+      <div class="brand">
+        <p class="mark" lang="en">Thailand<span>as is</span></p>
+        <div class="socials"><a href="https://www.instagram.com/omri.aviam/" target="_blank" rel="noopener" aria-label="אינסטגרם"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor"/></svg></a></div>
+      </div>
+    </div>
+    <div class="ft-bot">
+      <span>© Thailand As Is</span>
+      <span>אב־טיפוס פנימי. תמונות שמסומנות "תמונה זמנית" הן ברישיון Unsplash ויוחלפו בצילומים מקוריים. פריטים שמסומנים "לדוגמה" הם תוכן הדגמה.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="shared/content.js"></script>
+<script src="shared/map-data.js"></script>
+<script src="shared/components.js"></script>
+<script>
+{
+  const T = TAI, C = T.content, $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+  const MONTHS = ['ינואר', 'פברואר', 'מרץ', 'אפריל', 'מאי', 'יוני', 'יולי', 'אוגוסט', 'ספטמבר', 'אוקטובר', 'נובמבר', 'דצמבר'];
+  const SHORT = ['ינו', 'פבר', 'מרץ', 'אפר', 'מאי', 'יוני', 'יולי', 'אוג', 'ספט', 'אוק', 'נוב', 'דצמ'];
+  let month = new Date().getMonth() + 1;
+  const inSeason = r => r.season.includes(month);
+
+  $('.nav').innerHTML = C.nav.map(n => `<a href="${n.href}">${n.label}</a>`).join('');
+  $$('[data-img]').forEach(f => f.innerHTML = T.img(f.dataset.img, '', !('eager' in f.dataset)));
+
+  /* ---- tickets ---- */
+  const plane = '<svg viewBox="0 0 120 28" aria-hidden="true"><path d="M4 14h96" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3 5" stroke-linecap="round"/><path d="M116 14l-12-6 2 6-2 6z" fill="currentColor" transform="rotate(180 110 14)"/></svg>';
+  const bars = seed => { let x = 0, s = '', n = seed * 9301; while (x < 100) { n = (n * 9301 + 49297) % 233280; const w = 1 + (n % 4); s += `<rect x="${x}" y="0" width="${w}" height="40"/>`; x += w + 1 + (n % 3); } return `<svg class="bars" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true" fill="currentColor">${s}</svg>`; };
+  const ticket = (i, n, main) => {
+    const r = T.region(i.region);
+    const ext = i.href ? ` target="_blank" rel="noopener"` : '';
+    return `
+    <a class="tk ${main ? 'tk-main' : 'tk-sm'}" href="${i.href || '#map'}"${ext} style="--c:var(--r-${r.id})">
+      <div class="tk-part">
+        <div class="tk-top"><span>כרטיס עלייה · ${T.typeLabel[i.type]}${i.demo ? ' · לדוגמה' : ''}</span><b>THAILAND AS IS</b></div>
+        <div class="tk-body">
+          <figure class="tk-ph">${T.img(main ? i.imgWide : i.img)}</figure>
+          <div>
+            <div class="route">
+              <div class="pt"><small>מ</small><b lang="en">BKK</b><span>${main ? 'Suvarnabhumi' : 'בנגקוק'}</span></div>
+              ${plane}
+              <div class="pt"><small>אל</small><b>${i.short}</b><span>${r.name}</span></div>
+            </div>
+            <h3>${i.title}</h3>
+            ${main ? `<dl>${i.facts.map(([k, v]) => `<div><dt>${k}</dt><dd><bdi>${v}</bdi></dd></div>`).join('')}</dl>` : ''}
+          </div>
+        </div>
+      </div>
+      <div class="tk-stub"><div><small>מדריך</small><p class="no">${String(n).padStart(3, '0')}</p></div>${bars(n + 3)}<span class="go">${main ? 'לקריאה' : 'בקרוב'} ${T.arrow}</span></div>
+    </a>`;
+  };
+  const tk = ['bangkok-cat-boat', 'demo-chiangmai', 'demo-khaosok'].map(id => C.items.find(i => i.id === id));
+  $('#tickets').innerHTML = tk.map((i, n) => ticket(i, n + 1, n === 0)).join('');
+
+  /* ---- about ---- */
+  const a = C.about;
+  const split = a.text.indexOf(':') + 1, rest = a.text.slice(split).trim(), cut = rest.indexOf('כאן אני');
+  $('#aboutStage').innerHTML = `
+    <figure>${T.img('own-hero.jpg')}</figure>
+    <div class="card">
+      <h2>היי, אני ${a.name}!</h2>
+      <p class="t-hand">${a.text.slice(0, split)}</p>
+      <p class="t">${cut > 0 ? rest.slice(0, cut).trim() : rest}</p>
+      ${cut > 0 ? `<p class="t-end">${rest.slice(cut)}</p>` : ''}
+      <a class="btn" href="https://www.instagram.com/omri.aviam/" target="_blank" rel="noopener">עקבו באינסטגרם</a>
+    </div>`;
+  $('#stats').innerHTML = a.metrics.map(m => `<div><b class="${m.value == null ? 'empty' : ''}">${m.value ?? '—'}</b><span>${m.label}</span>${m.value == null ? '<em>למילוי על ידי עמרי</em>' : ''}</div>`).join('');
+
+  /* ---- map + months + postcard ---- */
+  const postmark = m => `<svg class="postmark" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="#fff" stroke="currentColor" stroke-width="2"/><circle cx="50" cy="50" r="34" fill="none" stroke="currentColor" stroke-width="1"/><text x="50" y="47" text-anchor="middle" font-family="Fredoka" font-size="15" font-weight="600" fill="currentColor">${MONTHS[m - 1]}</text><text x="50" y="64" text-anchor="middle" font-family="Rubik" font-size="9" letter-spacing="1.5" fill="currentColor">THAILAND</text></svg>`;
+  const render = (r, items) => `
+    ${postmark(month)}
+    <figure class="mp-img">${T.img(r.img, '', false)}</figure>
+    <div class="pc-body" style="--c:var(--r-${r.id})">
+      <p class="pc-en" lang="en">${r.en}</p>
+      <h3 class="pc-name">${r.name}</h3>
+      <p class="pc-season ${inSeason(r) ? '' : 'off'}">${inSeason(r) ? `עונה טובה ב${MONTHS[month - 1]}` : `${MONTHS[month - 1]} פחות מומלץ כאן`}</p>
+      <p class="pc-line">${r.line}</p>
+      ${items.length ? `<ul class="mp-list">${items.map(i => `<li><a href="${i.href || '#guides'}"${i.href ? ' target="_blank" rel="noopener"' : ''}><span>${i.title}</span>${T.demo(i)}${T.arrow}</a></li>`).join('')}</ul>` : '<p class="pc-note">עוד אין כאן מדריך.</p>'}
+      ${items.some(i => !i.demo) ? '' : '<p class="pc-note">באזור הזה יש כרגע רק תוכן לדוגמה.</p>'}
+    </div>`;
+  let map = null, curId = 'central';
+  function paintSeason() {
+    $$('.rg').forEach(g => { const ok = inSeason(T.region(g.dataset.r)); g.classList.toggle('season', ok); g.classList.toggle('off', !ok); });
+    const list = C.regions.filter(inSeason);
+    $('#inseason').innerHTML = `<span class="lbl">בעונה ב${MONTHS[month - 1]}:</span>` + list.map(r => `<button type="button" class="rc" data-r="${r.id}" aria-pressed="${curId === r.id}">${T.img(r.img)}${r.name}</button>`).join('');
+  }
+  map = T.map($('#mapbox'), { panel: $('#pc'), fill: 'photo', initial: 'central', render, onChange: r => { curId = r.id; paintSeason(); } });
+  $('#months').innerHTML = SHORT.map((m, i) => `<button type="button" data-m="${i + 1}" aria-label="${MONTHS[i]}" aria-pressed="${i + 1 === month}">${m}</button>`).join('');
+  $('#months').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    month = +b.dataset.m;
+    $$('#months button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    const cur = T.region(map.current);
+    if (!inSeason(cur)) { const first = C.regions.find(r => inSeason(r) && T.itemsIn(r.id).some(i => !i.demo)) || C.regions.find(inSeason); map.select(first.id); }
+    else map.refresh();
+  });
+  $('#inseason').addEventListener('click', e => { const b = e.target.closest('.rc'); if (b) map.select(b.dataset.r); });
+  paintSeason();
+  const goRegion = id => { map.select(id); $('#map').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); };
+  $$('[data-go]').forEach(b => b.addEventListener('click', () => goRegion(b.dataset.go)));
+  $('#ftRegions').innerHTML = C.regions.map(r => `<li><button type="button" data-r="${r.id}">${r.name}</button></li>`).join('');
+  $('#ftRegions').addEventListener('click', e => { const b = e.target.closest('button'); if (b) goRegion(b.dataset.r); });
+
+  /* ---- compare ---- */
+  const [t1, t2] = C.compare.title.split(', ');
+  $('#cmpTitle').textContent = t2 ? t1 + ',' : C.compare.title;
+  $('#cmpSub').textContent = t2 || '';
+  $('#cmp').innerHTML = T.compareHTML();
+  $('#cmpCap').innerHTML = C.compare.place + (C.compare.demo ? ' <span class="demo">לדוגמה</span>' : '');
+  T.compare($('[data-compare]'), { follow: true });
+
+  /* ---- gallery ---- */
+  const gallery = [
+    ['own-boatcats.jpg', 'החתולים של הואה טאקה', 'בנגקוק'],
+    ['street-cook.jpg', 'אוכל רחוב', 'בנגקוק'],
+    ['yaowarat-neon.jpg', 'יאוורט בלילה', 'צ׳יינה טאון, בנגקוק'],
+    ['wat-pho.jpg', 'ואט פו', 'בנגקוק'],
+    ['cm-temple.jpg', 'מקדש בעיר העתיקה', 'צ׳יאנג מאי'],
+    ['white-temple.jpg', 'המקדש הלבן', 'צ׳יאנג ראי'],
+    ['tuktuk-blue.jpg', 'טוק טוק', 'בנגקוק'],
+    ['khaosok-lake.jpg', 'האגם בחאו סוק', 'סוראט תאני'],
+    ['longtails.jpg', 'סירות זנב ארוך', 'קראבי'],
+    ['kohtao-dock.jpg', 'מזח בבוקר', 'איי המפרץ']
+  ];
+  $('#gal').innerHTML = gallery.map(([img, t, p]) => `<figure class="g">${T.img(img)}<figcaption><b>${t}</b><span>${p}</span></figcaption></figure>`).join('');
+  T.drift($('[data-drift]'), { always: true, ease: .14 });
+
+  T.nav($('[data-header]'));
+  T.reveal();
+}
+</script>
+</body>
+</html>

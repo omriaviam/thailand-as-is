@@ -1,0 +1,76 @@
+/* Thailand As Is — shared base. Structure only; every look comes from page tokens:
+   --bg --ink --muted --line --accent --accent-ink --font-head --font-body --font-hand --r (radius) --wrap */
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:80px}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bg,#fff);color:var(--ink,#1b1b1b);font:400 17px/1.6 var(--font-body,system-ui),system-ui,sans-serif;overflow-x:clip;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button{font:inherit;color:inherit}
+h1,h2,h3,h4{font-family:var(--font-head);margin:0;line-height:1.18;font-weight:500}
+p{margin:0}
+:focus-visible{outline:2px solid var(--accent-ink,#000);outline-offset:3px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{width:min(100% - 40px,var(--wrap,1200px));margin-inline:auto}
+.ico{width:18px;height:18px;flex:none}
+bdi,.ltr{unicode-bidi:isolate}
+.ltr{direction:ltr;display:inline-block}
+
+/* prototype markers */
+.tmp{position:absolute;inset-block-end:8px;inset-inline-start:8px;z-index:2;font:500 12px/1 var(--font-body);letter-spacing:0;padding:5px 7px;border-radius:4px;background:rgba(0,0,0,.55);color:#fff;pointer-events:none}
+.demo{display:inline-block;font:500 12px/1 var(--font-body);padding:4px 6px;border-radius:4px;border:1px solid currentColor;opacity:.7;vertical-align:middle;margin-inline-start:6px;white-space:nowrap}
+.proto-bar{font:400 13px/1.4 var(--font-body);background:#111;color:#fff;padding:8px 20px;text-align:center}
+.proto-bar a{color:#fff}
+
+/* skip link */
+.skip{position:absolute;inset-inline-start:12px;top:-60px;background:#fff;color:#000;padding:10px 14px;z-index:100;border-radius:6px}
+.skip:focus{top:12px}
+
+/* entrance: one short fade and rise, only with JS and motion allowed */
+.js [data-reveal]{opacity:0;transform:translateY(14px);transition:opacity .6s cubic-bezier(.2,.7,.2,1),transform .6s cubic-bezier(.2,.7,.2,1)}
+.js [data-reveal].in{opacity:1;transform:none}
+
+/* carousel structure */
+[data-track]{display:flex;gap:var(--gap,16px);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;padding-block:4px}
+[data-track]::-webkit-scrollbar{display:none}
+[data-track]>*{scroll-snap-align:start;flex:none}
+.cbtn{width:44px;height:44px;display:inline-grid;place-items:center;border:1px solid var(--line);border-radius:50%;background:var(--bg);cursor:pointer;transition:background-color .2s,color .2s,opacity .2s}
+.cbtn:hover:not(:disabled){background:var(--ink);color:var(--bg)}
+.cbtn:disabled{opacity:.3;cursor:default}
+.cbtn[data-next] .ico{transform:none}
+.cbtn[data-prev] .ico{transform:scaleX(-1)}
+
+/* comparison slider structure */
+.cmp{position:relative;overflow:hidden;touch-action:pan-y;user-select:none;cursor:ew-resize;background:#ddd}
+.cmp>img,.cmp-top img{width:100%;height:100%;object-fit:cover;pointer-events:none}
+.cmp-top{position:absolute;inset:0}
+.cmp-handle{position:absolute;top:0;bottom:0;width:2px;margin-left:-1px;background:#fff;pointer-events:none}
+.cmp-handle i{position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.cmp-handle i::before,.cmp-handle i::after{content:"";position:absolute;top:50%;width:7px;height:7px;border:solid var(--ink);border-width:0 0 1.6px 1.6px;margin-top:-4px}
+.cmp-handle i::before{left:11px;transform:rotate(45deg)}
+.cmp-handle i::after{right:11px;transform:rotate(-135deg)}
+.cmp input{position:absolute;opacity:0;inset:auto 0 0;width:100%;height:44px;margin:0;pointer-events:none}
+.cmp:has(input:focus-visible) .cmp-handle i{outline:2px solid var(--accent-ink,#000);outline-offset:3px}
+.cmp-lab{position:absolute;top:14px;font:500 13px/1 var(--font-body);background:rgba(255,255,255,.92);color:#111;padding:7px 10px;border-radius:4px;pointer-events:none}
+.cmp-a{left:14px}.cmp-b{right:14px}
+.cmp .tmp{inset-block-end:10px;inset-inline-start:auto;inset-inline-end:10px}
+
+/* map structure */
+.map-svg{width:100%;height:auto;overflow:visible}
+.rg{cursor:pointer;outline:none}
+.rg-base{transition:fill .25s,opacity .25s}
+.rg-photo{opacity:0;transition:opacity .35s;pointer-events:none}
+.rg.on .rg-photo{opacity:1}
+.rg:focus-visible .rg-base{stroke:var(--accent-ink,#000);stroke-width:2.5}
+.pins{pointer-events:none}
+.pin .pulse{fill:none;stroke-width:1.5;opacity:.6}
+@media (prefers-reduced-motion:no-preference){.pin.is-live .pulse{animation:pin 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}}
+@keyframes pin{from{transform:scale(.6);opacity:.8}to{transform:scale(1.6);opacity:0}}
+.chip{min-height:40px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:transparent;cursor:pointer;font:500 15px/1 var(--font-body);transition:background-color .2s,color .2s,border-color .2s}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+
+/* preview figure crossfade */
+[data-main]{position:relative}
+[data-main].in img{animation:fade .45s ease both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){[data-main].in img{animation:none}}
