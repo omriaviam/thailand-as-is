@@ -205,5 +205,68 @@ TAI.nyePhotos = {
     "src": "https://commons.wikimedia.org/wiki/File:Bridge_in_night_-_panoramio.jpg",
     "title": "Bridge in night - panoramio.jpg",
     "max": 720
+  },
+  "maha": {
+    "alt": "מגדל מהאנאקון ביום",
+    "by": "Supanut Arunoprayote",
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Maha_Nakhon_Building_07.23.jpg",
+    "title": "Maha Nakhon Building 07.23.jpg",
+    "max": 720
+  },
+  "boats": {
+    "alt": "ספינות מוארות בנהר צ׳או פראיה, מבט מ־ICONSIAM",
+    "by": "Welcome to Thailand",
+    "license": "CC0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "src": "https://commons.wikimedia.org/wiki/File:Chao_Phraya_et_Bang_Rak_vus_de_l%27Iconsiam.jpg",
+    "title": "Chao Phraya et Bang Rak vus de l'Iconsiam.jpg",
+    "max": 720
+  },
+  "anantara": {
+    "alt": "הפעמון בכניסה למלון Anantara Siam",
+    "by": "Chainwit.",
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Anantara_Siam_Bangkok_Hotel_bell.jpg",
+    "title": "Anantara Siam Bangkok Hotel bell.jpg",
+    "max": 720
+  },
+  "lobby": {
+    "alt": "ציור הקיר והמדרגות בלובי של Anantara Siam, צילום מ־2012",
+    "by": "Deror Avi",
+    "license": "CC BY-SA 3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Bangkok_P1130193.JPG",
+    "title": "Four Seasons Bangkok P1130193.JPG",
+    "max": 720
+  },
+  "rama": {
+    "alt": "גשר ראמה 8 בערב סילבסטר 2015",
+    "by": "Paul_012",
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Rama_VIII_Bridge_2015-12-31.jpg",
+    "title": "Rama VIII Bridge 2015-12-31.jpg",
+    "max": 720
+  },
+  "beams": {
+    "alt": "אלומות אור וספינות על הנהר בליל השנה החדשה 2013",
+    "by": "Nik Cyclist from Bangkok, Thailand",
+    "license": "CC BY 2.0",
+    "url": "https://creativecommons.org/licenses/by/2.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Bangkok_New_Year_2013_(8333497020).jpg",
+    "title": "Bangkok New Year 2013 (8333497020).jpg",
+    "max": 720
+  },
+  "above": {
+    "alt": "בנגקוק והנהר מלמעלה בשעת הדמדומים",
+    "by": "Nik Cyclist from Bangkok, Thailand",
+    "license": "CC BY 2.0",
+    "url": "https://creativecommons.org/licenses/by/2.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Bangrak_Dream_(8751108590).jpg",
+    "title": "Bangrak Dream (8751108590).jpg",
+    "max": 720
   }
 }
