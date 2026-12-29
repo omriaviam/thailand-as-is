@@ -1,272 +1,303 @@
+// w: the two widths on disk; h: height at the larger one. Entries without a licence are frames from Thailand As Is footage.
 TAI.nyePhotos = {
-  "night": {
-    "alt": "זיקוקי השנה החדשה מעל הנהר בבנגקוק ב־2013",
-    "by": "Nik Cyclist from Bangkok, Thailand",
-    "license": "CC BY 2.0",
-    "url": "https://creativecommons.org/licenses/by/2.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Bangkok_New_Year_2013_(8333497020).jpg",
-    "title": "Bangkok New Year 2013 (8333497020).jpg",
-    "max": 1500
-  },
-  "dusk": {
-    "alt": "גשר טקסין והנהר בשעת הדמדומים",
-    "by": "Nik Cyclist from Bangkok, Thailand",
-    "license": "CC BY 2.0",
-    "url": "https://creativecommons.org/licenses/by/2.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Bangrak_Dream_(8751108590).jpg",
-    "title": "Bangrak Dream (8751108590).jpg",
-    "max": 1500
-  },
-  "one": {
-    "alt": "מגדלי One Bangkok מכיוון פארק בנג׳קיטי",
-    "by": "Chainwit.",
-    "license": "CC BY 4.0",
-    "url": "https://creativecommons.org/licenses/by/4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:One_Bangkok_as_seen_from_Benjakiit_Forest_Park_(2025)_01.jpg",
-    "title": "One Bangkok as seen from Benjakiit Forest Park (2025) 01.jpg",
-    "max": 720
-  },
-  "fort": {
-    "alt": "הביתן בפארק סנטי צ׳אי פראקאן",
-    "by": "Rangan Datta Wiki",
-    "license": "CC BY-SA 4.0",
-    "url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Santi_Chai_Prakan_2.jpg",
-    "title": "Santi Chai Prakan 2.jpg",
-    "max": 720
-  },
-  "taksin": {
-    "alt": "המדרגות בגשר טקסין",
-    "by": "Michael Coghlan from Adelaide, Australia",
-    "license": "CC BY-SA 2.0",
-    "url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Zigzag_Stairs_at_Dusk_(17992418955).jpg",
-    "title": "Zigzag Stairs at Dusk (17992418955).jpg",
-    "max": 720
-  },
-  "icon": {
-    "alt": "רחבת ICONSIAM בלילה",
-    "by": "Supanut Arunoprayote",
-    "license": "CC BY 4.0",
-    "url": "https://creativecommons.org/licenses/by/4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Iconsiam_at_Night_(II).jpg",
-    "title": "Iconsiam at Night (II).jpg",
-    "max": 720
-  },
-  "wheel": {
-    "alt": "הגלגל הענק בטיילת אסיאטיק",
-    "by": "chee.hong",
-    "license": "CC BY 2.0",
-    "url": "https://creativecommons.org/licenses/by/2.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Asiatique_(11384515613).jpg",
-    "title": "Asiatique (11384515613).jpg",
-    "max": 720
-  },
-  "river": {
-    "alt": "זיקוקי חצות מול ICONSIAM בכניסה לשנת 2020",
-    "by": "PEAK99",
-    "license": "CC BY 4.0",
-    "url": "https://creativecommons.org/licenses/by/4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Fireworks_in_Thailand_beginning_2020_by_Peak_Hora_DSCN4305.jpg",
-    "title": "Fireworks in Thailand beginning 2020 by Peak Hora DSCN4305.jpg",
-    "max": 720
-  },
-  "pool": {
-    "alt": "מלון Centara Grand at CentralWorld בלילה",
-    "by": "DvTor8303",
-    "license": "CC0",
-    "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "src": "https://commons.wikimedia.org/wiki/File:Centara_Grand_at_CentralWorld_at_night_20261105_(cropped).jpg",
-    "title": "Centara Grand at CentralWorld at night 20261105 (cropped).jpg",
-    "max": 720
-  },
-  "rcb": {
-    "alt": "בניין River City מהנהר",
-    "by": "River City Bangkok",
-    "license": "CC BY-SA 4.0",
-    "url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:River_City_Aerial_02.jpg",
-    "title": "River City Aerial 02.jpg",
-    "max": 720
-  },
-  "ring": {
-    "alt": "הזירה באצטדיון ראג׳דמנרן",
-    "by": "B20180",
-    "license": "CC BY-SA 3.0",
-    "url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Rajadamnern%27s_ring.jpg",
-    "title": "Rajadamnern's ring.jpg",
-    "max": 720
-  },
-  "train": {
-    "alt": "רכבת עילית בבנגקוק",
-    "by": "Samagorn Boonnum",
-    "license": "CC BY-SA 3.0",
-    "url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Bts_Skytrain_(222203465).jpeg",
-    "title": "Bts Skytrain (222203465).jpeg",
-    "max": 720
-  },
-  "samyan": {
-    "alt": "מתחם סאמיאן מיטרטאון",
-    "by": "Chainwit.",
-    "license": "CC BY-SA 4.0",
-    "url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Samyan_Mitrtown_%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%A1%E0%B8%B4%E0%B8%95%E0%B8%A3%E0%B8%97%E0%B8%B2%E0%B8%A7%E0%B8%99%E0%B9%8C.jpg",
-    "title": "Samyan Mitrtown สามย่านมิตรทาวน์.jpg",
-    "max": 720
-  },
-  "em": {
-    "alt": "מזרקות בכניסה ל־EmQuartier",
-    "by": "Suicasmo",
-    "license": "CC BY-SA 4.0",
-    "url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:EmQuartier_20240915.jpg",
-    "title": "EmQuartier 20240915.jpg",
-    "max": 720
-  },
-  "pier": {
-    "alt": "טרמינל 21 ראמה 3 מכיוון הכביש",
-    "by": "Reversemos.sapanaht",
-    "license": "CC BY-SA 4.0",
-    "url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Rama_III_Road_and_Terminal_21_Rama_III.jpg",
-    "title": "Rama III Road and Terminal 21 Rama III.jpg",
-    "max": 720
-  },
-  "emsphere": {
-    "alt": "חזית EmSphere מתחת למסילת הרכבת",
-    "by": "Leongyy02",
-    "license": "CC BY-SA 4.0",
-    "url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Emsphere,_Bangkok,_June_2024.jpg",
-    "title": "Emsphere, Bangkok, June 2024.jpg",
-    "max": 720
-  },
-  "taxi": {
-    "alt": "מונית וטוק־טוקים ברחוב ראצ׳דמרי בבנגקוק",
-    "by": "S5A-0043",
-    "license": "CC BY 2.0",
-    "url": "https://creativecommons.org/licenses/by/2.0",
-    "src": "https://commons.wikimedia.org/wiki/File:(THA-Bangkok)_Taxi_and_tuk-tuks_on_Ratchadamri_Road_2024-02-10_(2).jpg",
-    "title": "(THA-Bangkok) Taxi and tuk-tuks on Ratchadamri Road 2024-02-10 (2).jpg",
-    "max": 720
-  },
-  "central": {
-    "alt": "הרחבה בכניסה ל־CentralWorld",
-    "by": "Supanut Arunoprayote",
-    "license": "CC BY 4.0",
-    "url": "https://creativecommons.org/licenses/by/4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Central_World_(I).jpg",
-    "title": "Central World (I).jpg",
-    "max": 720
-  },
-  "yod": {
-    "alt": "הטיילת ליד רציפי Yodpiman",
-    "by": "Phong Phat G",
-    "license": "CC BY-SA 3.0",
-    "url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Wang_Burapha_Phirom,_Phra_Nakhon,_Bangkok,_Thailand_-_panoramio_(19).jpg",
-    "title": "Wang Burapha Phirom, Phra Nakhon, Bangkok, Thailand - panoramio (19).jpg",
-    "max": 720
-  },
-  "white": {
-    "alt": "אסיאטיק, נקודת היציאה של Luxury White",
-    "by": "Ambikabahadur",
-    "license": "CC BY-SA 4.0",
-    "url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Asiatique_the_Riverfront_02.jpg",
-    "title": "Asiatique the Riverfront 02.jpg",
-    "max": 720
-  },
-  "occ": {
-    "alt": "מגדל One City Centre שבו נמצאת התצפית",
-    "by": "Bigcitydata",
-    "license": "CC BY 4.0",
-    "url": "https://creativecommons.org/licenses/by/4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:One_city_center_bangkok.jpg",
-    "title": "One city center bangkok.jpg",
-    "max": 720
-  },
-  "sight": {
-    "alt": "זיקוקי ICONSIAM מהנהר בראש השנה האזרחית 2020",
-    "by": "PEAK99",
-    "license": "CC BY 4.0",
-    "url": "https://creativecommons.org/licenses/by/4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Fireworks_in_Thailand_beginning_2020_by_Peak_Hora_DSCN4333_1.jpg",
-    "title": "Fireworks in Thailand beginning 2020 by Peak Hora DSCN4333 1.jpg",
-    "max": 720
-  },
-  "nightbridge": {
-    "alt": "גשר טקסין בלילה",
-    "by": "Anil Kaushik",
-    "license": "CC BY-SA 3.0",
-    "url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Bridge_in_night_-_panoramio.jpg",
-    "title": "Bridge in night - panoramio.jpg",
-    "max": 720
-  },
-  "maha": {
-    "alt": "מגדל מהאנאקון ביום",
-    "by": "Supanut Arunoprayote",
-    "license": "CC BY 4.0",
-    "url": "https://creativecommons.org/licenses/by/4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Maha_Nakhon_Building_07.23.jpg",
-    "title": "Maha Nakhon Building 07.23.jpg",
-    "max": 720
-  },
-  "boats": {
-    "alt": "ספינות מוארות בנהר צ׳או פראיה, מבט מ־ICONSIAM",
-    "by": "Welcome to Thailand",
-    "license": "CC0",
-    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "src": "https://commons.wikimedia.org/wiki/File:Chao_Phraya_et_Bang_Rak_vus_de_l%27Iconsiam.jpg",
-    "title": "Chao Phraya et Bang Rak vus de l'Iconsiam.jpg",
-    "max": 720
-  },
-  "anantara": {
-    "alt": "הפעמון בכניסה למלון Anantara Siam",
-    "by": "Chainwit.",
-    "license": "CC BY-SA 4.0",
-    "url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Anantara_Siam_Bangkok_Hotel_bell.jpg",
-    "title": "Anantara Siam Bangkok Hotel bell.jpg",
-    "max": 720
-  },
-  "lobby": {
-    "alt": "ציור הקיר והמדרגות בלובי של Anantara Siam, צילום מ־2012",
-    "by": "Deror Avi",
-    "license": "CC BY-SA 3.0",
-    "url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Bangkok_P1130193.JPG",
-    "title": "Four Seasons Bangkok P1130193.JPG",
-    "max": 720
-  },
-  "rama": {
-    "alt": "גשר ראמה 8 בערב סילבסטר 2015",
-    "by": "Paul_012",
-    "license": "CC BY-SA 4.0",
-    "url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Rama_VIII_Bridge_2015-12-31.jpg",
-    "title": "Rama VIII Bridge 2015-12-31.jpg",
-    "max": 720
-  },
-  "beams": {
-    "alt": "אלומות אור וספינות על הנהר בליל השנה החדשה 2013",
-    "by": "Nik Cyclist from Bangkok, Thailand",
-    "license": "CC BY 2.0",
-    "url": "https://creativecommons.org/licenses/by/2.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Bangkok_New_Year_2013_(8333497020).jpg",
-    "title": "Bangkok New Year 2013 (8333497020).jpg",
-    "max": 720
-  },
-  "above": {
-    "alt": "בנגקוק והנהר מלמעלה בשעת הדמדומים",
-    "by": "Nik Cyclist from Bangkok, Thailand",
-    "license": "CC BY 2.0",
-    "url": "https://creativecommons.org/licenses/by/2.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Bangrak_Dream_(8751108590).jpg",
-    "title": "Bangrak Dream (8751108590).jpg",
-    "max": 720
-  }
+ "burst": {
+  "alt": "זיקוקי סילבסטר מעל הנהר בבנגקוק, וספינות מוארות על המים",
+  "w": [
+   540,
+   1080
+  ],
+  "h": 1920
+ },
+ "sky": {
+  "alt": "מזרקות זהב וזיקוקים מעל הנהר מול ICONSIAM בליל סילבסטר",
+  "w": [
+   540,
+   1080
+  ],
+  "h": 1920
+ },
+ "river": {
+  "alt": "זיקוקים אדומים וירוקים מעל הנהר, במבט ממרפסת",
+  "w": [
+   540,
+   1080
+  ],
+  "h": 1920
+ },
+ "crowd": {
+  "alt": "הקהל מצלם את הזיקוקים מול הבמה של ICONSIAM",
+  "w": [
+   540,
+   1080
+  ],
+  "h": 1690
+ },
+ "table": {
+  "alt": "שולחן ערוך עם פרחים ונרות מול הזיקוקים על הנהר",
+  "w": [
+   540,
+   1080
+  ],
+  "h": 1920
+ },
+ "table2": {
+  "alt": "פרחים, נרות וצלחות על שולחן ארוך בערב סילבסטר",
+  "w": [
+   540,
+   1080
+  ],
+  "h": 960
+ },
+ "deck": {
+  "alt": "ארוחה על סיפון פתוח מול ICONSIAM המואר",
+  "w": [
+   540,
+   1080
+  ],
+  "h": 1497
+ },
+ "roof": {
+  "alt": "רוקדים על גג פתוח מעל אורות בנגקוק",
+  "w": [
+   540,
+   1080
+  ],
+  "h": 1613
+ },
+ "party": {
+  "alt": "קהל ענק מול מסכים עם הכיתוב Happy New Year ו־2026",
+  "w": [
+   540,
+   1080
+  ],
+  "h": 1920
+ },
+ "party2": {
+  "alt": "קרני לייזר ונייר כסף מעל רחבת הריקודים",
+  "w": [
+   540,
+   1080
+  ],
+  "h": 1920
+ },
+ "disco": {
+  "alt": "כדור מראות וצינורות ניאון מעל קהל במסיבת סילבסטר",
+  "w": [
+   540,
+   1080
+  ],
+  "h": 1920
+ },
+ "ticket": {
+  "alt": "מספר תור לרחבה של ICONSIAM",
+  "w": [
+   480,
+   972
+  ],
+  "h": 806
+ },
+ "blocked": {
+  "alt": "זיקוקים שמוסתרים חלקית מאחורי בניין",
+  "w": [
+   540,
+   1080
+  ],
+  "h": 1574
+ },
+ "jam": {
+  "alt": "מונית תקועה בין אופנועים ליד ICONSIAM בערב סילבסטר",
+  "w": [
+   540,
+   1080
+  ],
+  "h": 1536
+ },
+ "ride": {
+  "alt": "עמרי על אופנוע באמצע הפקק ליד ICONSIAM",
+  "w": [
+   540,
+   1080
+  ],
+  "h": 1632
+ },
+ "gold": {
+  "alt": "שובלי זיקוקים בזהב",
+  "w": [
+   800,
+   1600
+  ],
+  "h": 1200,
+  "by": "PEAK99",
+  "license": "CC BY 3.0",
+  "url": "https://creativecommons.org/licenses/by/3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Fireworks_in_Bangkok_Thailand_2019_12.jpg"
+ },
+ "night": {
+  "alt": "זיקוקי חצות מעל הנהר בכניסה לשנת 2020, במבט מגשר טקסין",
+  "w": [
+   960,
+   1920
+  ],
+  "h": 1267,
+  "by": "PEAK99",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Fireworks_in_Thailand_beginning_2020_by_Peak_Hora_DSCN4323.jpg"
+ },
+ "bridge": {
+  "alt": "הזיקוקים של ICONSIAM בכניסה לשנת 2020, במבט מגשר טקסין",
+  "w": [
+   720,
+   1440
+  ],
+  "h": 1080,
+  "by": "PEAK99",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Fireworks_in_Thailand_beginning_2020_by_Peak_Hora_DSCN4319.jpg"
+ },
+ "fleet": {
+  "alt": "ספינות מוארות מתחת לזיקוקי סילבסטר על נהר צ׳או פראיה",
+  "w": [
+   960,
+   1920
+  ],
+  "h": 1267,
+  "by": "PEAK99",
+  "license": "CC BY 3.0",
+  "url": "https://creativecommons.org/licenses/by/3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Fireworks_in_Bangkok_Thailand_2019_06.jpg"
+ },
+ "boats": {
+  "alt": "עשרות ספינות מוארות על הנהר בליל סילבסטר",
+  "w": [
+   540,
+   1080
+  ],
+  "h": 1012,
+  "by": "PEAK99",
+  "license": "CC BY 3.0",
+  "url": "https://creativecommons.org/licenses/by/3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Fireworks_in_Bangkok_Thailand_2019_01.jpg"
+ },
+ "asia": {
+  "alt": "קהל מצלם זיקוקים באסיאטיק, מתחת לגלגל הענק",
+  "w": [
+   540,
+   1024
+  ],
+  "h": 681,
+  "by": "Heiko S",
+  "license": "CC BY 2.0",
+  "url": "https://creativecommons.org/licenses/by/2.0",
+  "src": "https://www.flickr.com/photos/hko_s/8230876219/"
+ },
+ "wheel": {
+  "alt": "הגלגל הענק של אסיאטיק מואר בלילה",
+  "w": [
+   480,
+   768
+  ],
+  "h": 1024,
+  "by": "black_claw",
+  "license": "CC BY 2.0",
+  "url": "https://creativecommons.org/licenses/by/2.0",
+  "src": "https://www.flickr.com/photos/black_claw/33965210483/"
+ },
+ "samyan": {
+  "alt": "Samyan Mitrtown מואר בוורוד בלילה",
+  "w": [
+   540,
+   1080
+  ],
+  "h": 1344,
+  "by": "Chainwit.",
+  "license": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:SamyanMitrtown102019night.jpg"
+ },
+ "quartier": {
+  "alt": "Quartier Parc ב־EmQuartier בקישוטי החורף",
+  "w": [
+   540,
+   1080
+  ],
+  "h": 1352,
+  "by": "กสิณธร ราชโอรส",
+  "license": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:%E0%B8%A8%E0%B8%B9%E0%B8%99%E0%B8%A2%E0%B9%8C%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B9%89%E0%B8%B2%E0%B8%94%E0%B8%B4_%E0%B9%80%E0%B8%AD%E0%B9%87%E0%B8%A1%E0%B8%84%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B9%8C_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%A7%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%B2_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_The_Emquartier,Vadhana,Bangkok_(3).jpg"
+ },
+ "fight": {
+  "alt": "קרב אגרוף תאילנדי בזירה של ראג׳דמנרן",
+  "w": [
+   640,
+   1280
+  ],
+  "h": 874,
+  "by": "BrokenSphere",
+  "license": "CC BY 3.0",
+  "url": "https://creativecommons.org/licenses/by/3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Muay_Thai_match_at_Rajadamnern_Stadium_2007-05-20_9.JPG"
+ },
+ "maha": {
+  "alt": "אורות בנגקוק מבעד לזכוכית של Mahanakhon",
+  "w": [
+   480,
+   960
+  ],
+  "h": 1296,
+  "by": "Shivashanky",
+  "license": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:King_Power_Mahanakhon_Rooftop_View_of_Bangkok.jpg"
+ },
+ "rcb": {
+  "alt": "River City Bangkok, במבט מהנהר",
+  "w": [
+   640,
+   1280
+  ],
+  "h": 853,
+  "by": "River City Bangkok",
+  "license": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:River_City_Aerial_02.jpg"
+ },
+ "one": {
+  "alt": "מגדלי One Bangkok מעל הפארק הסמוך",
+  "w": [
+   720,
+   1440
+  ],
+  "h": 960,
+  "by": "Chainwit.",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:One_Bangkok_as_seen_from_Benjakiit_Forest_Park_(2025)_01.jpg"
+ },
+ "fort": {
+  "alt": "הביתן בפארק סנטי צ׳אי פראקאן, על שפת הנהר",
+  "w": [
+   480,
+   720
+  ],
+  "h": 720,
+  "by": "Rangan Datta Wiki",
+  "license": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Santi_Chai_Prakan_2.jpg"
+ },
+ "central": {
+  "alt": "הרחבה בכניסה ל־CentralWorld",
+  "w": [
+   480,
+   720
+  ],
+  "h": 720,
+  "by": "Supanut Arunoprayote",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Central_World_(I).jpg"
+ }
 }
