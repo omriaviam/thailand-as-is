@@ -73,7 +73,7 @@ body[data-page] .hd{position:absolute;background:var(--ink)}
 .sold .buy{margin-top:20px}
 
 /* photo tiles: the home page mosaic and the row under every category */
-.tile{position:relative;display:block;overflow:hidden;border-radius:6px;background:var(--night);color:#fff;text-decoration:none;isolation:isolate}
+.tile{position:relative;display:block;overflow:hidden;border-radius:18px;background:var(--night);color:#fff;text-decoration:none;isolation:isolate}
 .tile img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover}
 .tile:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#04070fe6,#04070f99 26%,transparent 62%)}
 .tile div{position:absolute;inset:auto 0 0;padding:20px}
@@ -105,9 +105,9 @@ body:not([data-page]) .lead{max-width:32ch}
 .mosaic [data-kind=parties]{grid-area:e}.mosaic [data-kind=dinner]{grid-area:f}.mosaic [data-kind=early]{grid-area:g}.mosaic [data-kind=mistakes]{grid-area:h}
 .mosaic [data-kind=fireworks] h3{font-size:clamp(34px,3.4vw,46px)}
 .mosaic [data-kind=cruises] h3,.mosaic [data-kind=dinner] h3,.mosaic [data-kind=early] h3{font-size:32px}
-.mosaic [data-kind=cruises] img{object-position:50% 78%}
-.mosaic [data-kind=early] img{object-position:50% 30%}
-.mosaic [data-kind=dinner] img{object-position:50% 70%}
+.mosaic [data-kind=cruises] img{object-position:50% 42%}
+.mosaic [data-kind=early] img{object-position:50% 26%}
+.tile[data-kind=dinner] img{object-position:50% 78%}
 .tile[data-kind=mistakes] img{object-position:50% 40%}
 .clock{overflow:hidden;background:#070b16;color:#fff;padding-block:clamp(72px,8vw,120px);isolation:isolate}
 .clock>img{position:absolute;z-index:-1;inset-block:0;left:0;width:58%;height:100%;object-fit:cover;opacity:.72;-webkit-mask-image:linear-gradient(90deg,#000 25%,transparent 92%);mask-image:linear-gradient(90deg,#000 25%,transparent 92%)}
@@ -128,13 +128,16 @@ body:not([data-page]) .lead{max-width:32ch}
 .view{display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,5vw,72px);align-items:center}
 .view:nth-child(even){grid-template-columns:7fr 5fr}
 .view:nth-child(odd) figure{order:1}
-.view figure img{aspect-ratio:4/3;border-radius:4px}
-.view:nth-child(4) figure img{aspect-ratio:4/5}
+
+
 .view h2,.stage h2{font-size:clamp(36px,4.2vw,58px);line-height:1.05}
 .view .copy{margin-top:20px}
 .note{border-block:1px solid var(--rule);padding-block:28px;display:grid;grid-template-columns:1fr 2fr auto;gap:12px 40px;align-items:center}
 .note h2{font-size:28px}
 
+.showtime{display:grid;grid-template-columns:7fr 5fr;gap:clamp(28px,5vw,72px);align-items:center}
+.showtime h2{font-size:clamp(36px,4.2vw,58px);line-height:1.05;margin-bottom:12px}
+.showtime .tip{margin-top:12px;color:var(--soft)}
 /* ---------- city stages: a street poster ---------- */
 [data-page=city] .cover{background:var(--block)}
 [data-page=city] .cover .wrap{display:grid;grid-template-columns:5fr 7fr;gap:clamp(24px,4vw,56px);align-items:end}
@@ -148,7 +151,7 @@ body:not([data-page]) .lead{max-width:32ch}
 .stage figure{grid-row:1/3}
 .stage .actions{align-self:start}
 .stage figure img{aspect-ratio:4/5}
-.stage .hours{margin-top:28px;font-size:clamp(48px,5.4vw,76px)}
+.stage .hours{margin-top:24px;font-size:clamp(40px,4.5vw,68px)}
 .stage .price{display:block;margin-top:16px;font:500 24px var(--font-head)}
 
 /* ---------- cruises: a pier timetable ---------- */
@@ -161,16 +164,18 @@ body:not([data-page]) .lead{max-width:32ch}
 [data-page=cruises] .say h1{grid-row:2/4;margin-bottom:0;font-size:clamp(44px,5vw,72px)}
 [data-page=cruises] .say .lead{margin-top:16px}
 .board .jump{margin-bottom:12px}
-.sail{display:grid;grid-template-columns:150px minmax(0,1.1fr) minmax(0,1.5fr);gap:8px clamp(20px,3vw,44px);padding-block:32px;border-bottom:1px solid var(--rule)}
+.sail{display:grid;grid-template-columns:minmax(240px,340px) minmax(0,1fr) minmax(0,1.35fr);grid-template-rows:auto auto auto 1fr;gap:8px clamp(20px,3vw,44px);padding-block:36px;border-bottom:1px solid var(--rule)}
+.sail figure{grid-row:1/5}
+.sail>:is(.hours,header,.price,.actions){grid-column:2}
 .sail h2{font-size:clamp(26px,2.5vw,34px)}
-.sail .price{grid-column:2;grid-row:2;font:500 24px var(--font-head)}
-.sail .copy{grid-column:3;grid-row:1/4}
-.sail .actions{grid-column:2;grid-row:3;margin-top:8px;align-self:start}
-.sail .hours{grid-row:1/4}
+.sail header{margin-top:12px}
+.sail .price{font:500 24px var(--font-head)}
+.sail .copy{grid-column:3;grid-row:1/5}
+.sail .actions{margin-top:8px;align-self:start}
 .aboard{margin-top:56px;background:#dcebe9}
 .aboard .wrap{display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,5vw,72px);align-items:center}
-.aboard figure{height:100%}
-.aboard figure img{aspect-ratio:1/1.1;object-position:50% 88%}
+.aboard figure{margin-block:32px}
+.aboard figure img{object-position:50% 82%}
 .aboard .sold{padding-block:48px;max-width:52ch}
 
 /* ---------- roofs: led by the floor number ---------- */
@@ -181,67 +186,63 @@ body:not([data-page]) .lead{max-width:32ch}
 .floors{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(32px,5vw,72px);margin-top:16px}
 .floor{display:grid;grid-template-columns:auto 1fr;gap:0 28px;align-content:start;padding-block:44px;border-bottom:1px solid var(--rule)}
 .floor figure{grid-column:1/-1;margin-bottom:24px}
-.floor figure img{aspect-ratio:3/2;border-radius:4px}
-.floor.seen:first-child{grid-column:1/-1;grid-template-columns:minmax(0,1.25fr) auto minmax(0,1fr);align-items:center}
-.floor.seen:first-child figure{grid-column:1;margin:0}
+
+.floor:is(:first-child,:last-child){grid-column:1/-1;grid-template-columns:minmax(0,1.25fr) auto minmax(0,1fr);align-items:center}
+.floor:is(:first-child,:last-child) figure{grid-column:1;margin:0}
 .storey{font:500 clamp(48px,5.4vw,80px)/.9 var(--font-head);color:var(--mark);font-variant-numeric:tabular-nums;min-width:1.25em}
 .storey span{display:block;font:400 16px/1.4 var(--font-body);margin-bottom:6px}
 .storey bdi{white-space:nowrap}
-.floor:last-child{grid-column:1/-1}
-.floor:last-child .copy{max-width:64ch}
 #e24.floor .storey{font-size:clamp(40px,4vw,58px)}
 .floor h2{font-size:clamp(28px,2.7vw,38px)}
 .floor .copy{margin-top:16px}
 [data-page=roofs] .sold{margin-top:48px;max-width:60ch}
 
 /* ---------- parties: a line-up ---------- */
-.strip{position:relative;display:grid;grid-template:100%/repeat(3,1fr);height:clamp(400px,38vw,640px)}
-.strip:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0d080f,#0d080fc7 40%,transparent 80%)}
+.club-scene{position:relative;height:clamp(420px,43vw,710px)}
+.club-scene img{object-position:50% 30%}
+.club-scene:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0d080f,#0d080fc7 40%,transparent 80%)}
 [data-page=parties] .cover .wrap{margin-top:clamp(-250px,-17vw,-150px);position:relative}
 [data-page=parties] .cover .date{color:#fff}
 [data-page=parties] .say h1{font-size:clamp(52px,8.2vw,120px);line-height:.98;max-width:9em}
-.act{display:grid;grid-template-rows:auto 1fr;grid-template-columns:minmax(0,5fr) minmax(0,2fr) minmax(0,5fr);gap:0 clamp(24px,3.6vw,52px);padding-block:44px;border-bottom:1px solid var(--rule)}
-.act h2{font-size:clamp(38px,5vw,72px);line-height:1}
+.act{display:grid;grid-template-rows:auto 1fr;grid-template-columns:minmax(0,4fr) minmax(0,3.4fr) minmax(0,4.6fr);gap:0 clamp(24px,3.6vw,52px);padding-block:44px;border-bottom:1px solid var(--rule)}
+.act h2{font-size:clamp(32px,3.5vw,50px);line-height:1.04}
 .act .tag{margin-bottom:12px}
-.act .hours{font-size:36px}
+.act .hours{font-size:32px;margin-top:24px}
+.act figure{grid-row:1/3}
+.act:not(:has(figure)) :is(header,.door){grid-column:1/3}
 .act .door .price{display:block;margin-top:14px;font:500 20px var(--font-head)}
-.act header,.act .door{grid-row:1/3}
-.act .actions{grid-column:3;align-self:start}
+.act .copy,.act .actions{grid-column:3}
+.act .copy{grid-row:1}
+.act .actions{grid-row:2;align-self:start}
 
 /* ---------- dinner: a printed menu ---------- */
 [data-page=dinner] .cover{display:grid;grid-template-columns:5fr 7fr;align-items:center;background:#fffaf1}
 [data-page=dinner] .cover figure{position:relative;height:clamp(520px,54vw,780px)}
-[data-page=dinner] .cover img{object-position:50% 72%}
-figcaption{position:absolute;inset:auto 0 0;padding:32px 20px 12px;color:#fff;font-size:14px;background:linear-gradient(0deg,#0008,transparent)}
+[data-page=dinner] .cover img{object-position:50% 68%}
 [data-page=dinner] .say{justify-self:center;max-width:620px;padding:48px 28px;text-align:center}
 [data-page=dinner] .say .lead{margin-inline:auto}
 [data-page=dinner] .stamp{justify-content:center}
 .menu-card{--wrap:760px;padding-top:24px}
 .course{padding-block:48px;border-bottom:1px solid var(--rule)}
+.course figure{margin-bottom:28px}
 .course header{text-align:center}
 .course h2{font-size:clamp(36px,4vw,52px);color:var(--mark)}
 .line{display:flex;align-items:baseline;gap:12px;font-size:20px;margin-block:20px;font-variant-numeric:tabular-nums}
 .line i{flex:1;border-bottom:2px dotted #7a233366}
 .course .actions{justify-content:center}
 [data-page=dinner] .fine{text-align:center;margin-inline:auto}
-.table-side{--wrap:960px;display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px);align-items:center;margin-top:64px}
-.table-side img{aspect-ratio:5/4}
+.table-side{--wrap:760px;margin-top:56px;text-align:center}
 
-/* ---------- before midnight: two evenings side by side ---------- */
-[data-page=early] .cover .say{padding-block:56px 48px;max-width:820px}
-.pair{display:grid;grid-template-columns:1fr 1fr}
-.side{display:grid;grid-template-rows:auto 1fr}
-.side figure{position:relative;height:clamp(380px,46vw,700px)}
-.side:first-child figure img{object-position:50% 48%}
-.side:last-child figure img{object-position:92% 50%}
-.side>div{padding:40px clamp(20px,4vw,64px) 48px}
-.side:first-child>div{background:#dce8d4;padding-inline-start:max(20px,calc(50vw - 590px))}
-.side:last-child>div{background:#173b2b;padding-inline-end:max(20px,calc(50vw - 590px))}
-.side:last-child{--text:#f2f6ee;--soft:#b7c9bb;--mark:#ffd27d;--cta:#ffd27d;--cta-text:#173b2b;--good:#a8dfc0;--few:#ffbf8a;color:var(--text)}
-.side .hours{font-size:clamp(60px,7vw,104px);margin-bottom:28px}
-.side h2{font-size:clamp(32px,3.4vw,46px)}
-.side .copy{margin-top:20px}
-
+/* ---------- before midnight ---------- */
+[data-page=early] .cover .say{padding-block:48px 12px;max-width:870px}
+.afternoons{--wrap:1020px}
+.outing{display:grid;grid-template-columns:clamp(210px,29vw,300px) minmax(0,1fr);gap:0 clamp(24px,5vw,70px);padding-block:38px;border-top:1px solid var(--rule);align-content:center}
+.outing figure{grid-row:1/4;align-self:center}
+.outing header{align-self:end}
+.outing h2{font-size:clamp(30px,3vw,42px)}
+.outing .facts{color:var(--mark);font-weight:500}
+.outing .copy{margin-top:16px}
+.outing .actions{align-self:start}
 [data-page=early] .fine{margin-top:0}
 
 /* ---------- eight mistakes: numbered notes ---------- */
@@ -257,7 +258,7 @@ figcaption{position:absolute;inset:auto 0 0;padding:32px 20px 12px;color:#fff;fo
 #list a:hover{text-decoration:underline;text-underline-offset:5px}
 .warning{display:grid;grid-template-columns:64px minmax(0,4fr) minmax(0,8fr);gap:0 clamp(20px,3.4vw,44px);padding-block:64px;border-bottom:1px solid var(--rule)}
 .count{font:500 72px/.8 var(--font-head);color:var(--mark)}
-.warning figure img{height:auto;border-radius:4px}
+
 .story{max-width:640px}
 .story h2{font-size:clamp(30px,3.3vw,44px)}
 .risk{font:400 19px/1.6 var(--font-round);margin-top:16px}
@@ -288,17 +289,18 @@ summary{cursor:pointer}
 @media(max-width:1000px){
   .mosaic{grid-template-rows:260px 300px 260px 260px}
   .tile p{font-size:15px}
-  .sail{grid-template-columns:120px 1fr}
-  .sail .copy{grid-column:2;grid-row:4;margin-top:8px}
-  .sail .hours{grid-row:1/5}
+  .sail{grid-template-columns:minmax(200px,2fr) 3fr;grid-template-rows:none}
+  .sail figure{grid-row:1/6}
+  .sail .copy{grid-column:2;grid-row:auto;margin-top:8px}
   .floors{column-gap:36px}
   .floor{grid-template-columns:1fr}
   .storey{margin-bottom:12px}
   .storey span{display:inline;margin-inline-end:10px}
-  .act{grid-template-columns:1fr 1.2fr;row-gap:20px}
-  .act header{grid-column:1/-1;grid-row:auto}
-  .act .door{grid-row:2/4}
-  .act .actions{grid-column:2;margin-top:0}
+  .act{grid-template-columns:1fr 1.2fr;grid-template-rows:none}
+  .act figure{grid-row:1/4}
+  .act>:is(header,.door,.copy,.actions){grid-column:2;grid-row:auto}
+  .act .copy{margin-top:20px}
+  .act:not(:has(figure))>:is(header,.door,.copy,.actions){grid-column:1/-1}
 }
 @media(max-width:820px){
   .hd .wrap{min-height:64px;gap:8px}
@@ -306,40 +308,30 @@ summary{cursor:pointer}
   .hd .nav{position:absolute;inset:100% 0 auto;background:var(--ink);color:#fff;max-height:calc(100vh - 64px);overflow:auto;box-shadow:none}
   .hd .nav a{font-size:22px;font-weight:500;border-color:#ffffff24}
   .switch{margin-top:64px}
-  .view,.view:nth-child(even){grid-template-columns:1fr;gap:24px}
+  .view,.view:nth-child(even),.showtime{grid-template-columns:1fr;gap:24px}
   .view:nth-child(odd) figure{order:0}
-  .views .view figure{margin-inline:-20px}
-  .views .view figure img{border-radius:0}
   .note{grid-template-columns:1fr}
   [data-page=city] .cover .wrap{grid-template-columns:1fr;gap:0}
   [data-page=city] .say{padding-block:36px 28px}
-  [data-page=city] .cover figure{margin:0 -20px -32px 20px}
+  [data-page=city] .cover figure{margin:0 0 -32px}
   .stage{grid-template-columns:1fr 1fr;grid-template-rows:auto;gap:24px}
   .stage header,.stage figure{grid-row:auto}
   .stage .copy,.stage .actions{grid-column:1/-1}
   .stage .actions{margin-top:0}
   [data-page=cruises] .say{display:block}
   [data-page=cruises] .say h1{margin-top:8px}
-  .aboard .wrap,.table-side{grid-template-columns:1fr}
+  .aboard .wrap{grid-template-columns:1fr}
   .aboard .wrap{gap:0}
-  .aboard figure{margin-inline:-20px}
-  .aboard figure img{aspect-ratio:4/3}
-  .aboard .sold{padding-block:32px 40px}
+  .aboard .sold{padding-block:0 40px}
   .floors{grid-template-columns:1fr}
-  .floor.seen:first-child{grid-template-columns:1fr}
-  .floor.seen:first-child figure{margin-bottom:24px}
+  .floor:is(:first-child,:last-child){grid-template-columns:1fr}
+  .floor:is(:first-child,:last-child) figure{margin-bottom:24px}
   [data-page=dinner] .cover,[data-page=roofs] .cover{grid-template-columns:1fr}
   [data-page=dinner] .cover figure{height:min(118vw,620px)}
   [data-page=roofs] .cover figure{order:0;height:min(104vw,560px)}
   [data-page=roofs] .cover .say{padding:32px 20px 40px}
-  .pair{grid-template-columns:1fr}
-  .side>div,.side:first-child>div,.side:last-child>div{padding:32px 20px 44px}
-  .side figure{height:min(74vw,460px)}
-  .side:first-child figure{height:min(120vw,760px)}
   .warning{grid-template-columns:44px 1fr;gap:20px 12px;padding-block:44px}
   .warning figure{grid-column:2}
-  .warning figure img{aspect-ratio:4/3;object-fit:cover}
-  #cruise figure img{object-position:50% 88%}
   .story{grid-column:1/-1;max-width:none}
   .count{font-size:56px}
   #list ol{columns:2}
@@ -352,6 +344,16 @@ summary{cursor:pointer}
   .mosaic .tile[data-kind=dinner]{order:1}.mosaic .tile[data-kind=early]{order:2}.mosaic .tile[data-kind=mistakes]{order:3}
   .mosaic .tile[data-kind=parties]{grid-column:auto}
   .mosaic .tile[data-kind]:not([data-kind=fireworks],[data-kind=dinner]) h3{font-size:23px}
+}
+@media(max-width:670px){
+  [data-page=early] .cover .say{padding-block:32px 4px}
+  .outing{grid-template-columns:1fr 46%;gap:18px 14px;padding-block:26px}
+  .outing figure{grid-column:2;grid-row:1;align-self:center}
+  .outing header{grid-column:1;grid-row:1;align-self:center}
+  .outing h2{font-size:clamp(23px,6vw,32px)}
+  .outing .tag{font-size:15px}
+  .outing .facts{margin-top:8px;font-size:16px;gap:4px 14px}
+  .outing .copy,.outing .actions{grid-column:1/-1;margin:0}
 }
 @media(max-width:610px){
   :root{--gap:72px;scroll-padding-top:68px}
@@ -383,28 +385,28 @@ summary{cursor:pointer}
   .jump::-webkit-scrollbar{display:none}
   .jump a{flex:none}
   .stage{padding-block:32px;gap:20px 16px}
-  .stage h2{font-size:clamp(28px,8.6vw,36px)}
-  .stage .hours{font-size:44px;margin-top:20px}
+  .stage h2{font-size:clamp(21px,6.35vw,34px)}
+  .stage .hours{font-size:clamp(29px,8vw,44px);margin-top:14px}
   .sail{grid-template-columns:1fr auto;gap:12px 16px;padding-block:28px}
-  .sail header{grid-column:1/-1;grid-row:1}
-  .sail .hours,.sail .price{grid-column:auto;grid-row:2}
+  .sail>:is(figure,header,.copy,.actions){grid-column:1/-1;grid-row:auto}
+  .sail header{order:1;margin:0}
+  .sail>:is(.hours,.price){grid-column:auto;order:2}
+  .sail .copy{order:3;margin:0}
+  .sail .actions{order:4}
   .sail .hours{font-size:40px}
-  .sail .copy{grid-column:1/-1;grid-row:3;margin:0}
-  .sail .actions{grid-column:1/-1;grid-row:4}
   .aboard{margin-top:40px}
   .floor{padding-block:32px}
-  .strip{grid-template:100%/1fr 1fr;height:112vw}
-  .strip img:last-child{display:none}
-  [data-page=parties] .cover .wrap{margin-top:-150px}
+  .club-scene{height:clamp(340px,98vw,460px)}
+  [data-page=parties] .cover .wrap{margin-top:-124px}
   .act{display:block;padding-block:32px}
   .act>*+*{margin-top:16px!important}
   .act .door{display:flex;flex-wrap:wrap;gap:0 16px;align-items:start;justify-content:space-between}
   .act .door .price{margin:4px 0 0}
+  .act .hours{margin:0}
   .act .actions{grid-column:auto}
   .course{padding-block:36px}
   .line{font-size:18px}
   [data-page=mistakes] .cover .wrap{grid-template-columns:1fr;padding-top:28px;gap:8px}
-  [data-page=mistakes] .cover figure{margin-inline:-20px}
   [data-page=mistakes] .cover figure img{aspect-ratio:1}
   [data-page=mistakes] .say h1{font-size:clamp(38px,11vw,50px)}
   .risk{font-size:18px}
@@ -423,3 +425,20 @@ summary{cursor:pointer}
 @media(prefers-reduced-motion:no-preference) and (hover:hover){.tile:hover img{transform:scale(1.03)}}
 @media(prefers-reduced-motion:reduce){*,*::after,*::before{transition:none!important}}
 @keyframes rise{from{opacity:0;transform:translateY(12px)}}
+/* Keep photos inset from the page edge, except for the full-bleed covers. */
+main figure{border-radius:18px;overflow:hidden}
+main .cover figure{border-radius:0 0 20px 20px}
+[data-page=city] .cover figure,[data-page=mistakes] .cover figure{border-radius:18px}
+main :is(.view,.showtime,.stage,.sail,.floor,.act,.course,.outing,.warning,.aboard) figure{align-self:start;aspect-ratio:var(--shape,1)}
+.view,.showtime{--shape:5/4}
+.sail,.act,.aboard{--shape:4/3}
+.floor{--shape:3/2}
+.course{--shape:8/5}
+main :is(.view,.showtime,.outing,.aboard) figure{align-self:center}
+.stage figure img{aspect-ratio:auto}
+.warning#iconsiam img{object-position:50% 86%}
+.warning#view img{object-position:50% 38%}
+.warning#return img{object-position:50% 70%}
+.stage h2,.floor h2,.act h2,.course h2{overflow-wrap:anywhere}
+@media(min-width:821px){.stage h2{font-size:clamp(30px,3.35vw,48px)}}
+@media(min-width:611px) and (max-width:1000px){.stage h2{font-size:clamp(25px,3.4vw,34px)}}

@@ -26,7 +26,7 @@
     used.add(key)
     if(phone) used.add(phone)
     const {alt,w,h} = photos[key]
-    const img = `<img src="${src(key,w[0])}" srcset="${set(key)}" sizes="${sizes}" width="${w[1]}" height="${h}" alt="${esc(alt)}" ${first?'fetchpriority="high"':'loading="lazy"'} decoding="async">`
+    const img = `<img src="${src(key,w[0])}" srcset="${set(key)}" sizes="${sizes}" width="${w[w.length-1]}" height="${h}" alt="${esc(alt)}" ${first?'fetchpriority="high"':'loading="lazy"'} decoding="async">`
     return phone ? `<picture><source media="(max-width:700px)" srcset="${set(phone)}" sizes="100vw">${img}</picture>` : img
   }
   const external = (href,label,cls='',title='') => `<a href="${esc(href)}" target="_blank" rel="noopener noreferrer" class="${cls}" ${title?`aria-label="${esc(title)}"`:''}>${label}</a>`
@@ -77,58 +77,74 @@
 
   /* ---------- parts every category page arranges in its own way ---------- */
   const date = '<p class="date"><time datetime="2026-12-31">יום חמישי · 31 בדצמבר 2026</time></p>'
-  const stamp = `<div class="wrap stamp"><img src="${root}../../shared/omri.jpg" width="44" height="44" alt=""><p><b>עמרי · Thailand As Is</b><span>עודכן ב־28.12.2026 · שעון בנגקוק</span></p></div>`
+  const stamp = `<div class="wrap stamp"><img src="${root}../../shared/omri.jpg" width="44" height="44" alt=""><p><b>עמרי · Thailand As Is</b><span>עודכן ב־29.12.2026 · שעון בנגקוק</span></p></div>`
   const say = title => `<div class="say">${date}<h1>${title||current.title}</h1><p class="lead">${current.intro}</p>${current.help?help(current.help,current.helpText):''}</div>`
-  const time = e => `<span class="time">${e.arrival?'הגעה ':e.collection?'חלוקה ':''}<bdi>${e.time}</bdi></span>`
+  const time = e => `<span class="time">${e.arrival?'הגעה ':e.collection?'חלוקה ':''}<bdi>${ltr(e.time)}</bdi></span>`
   const price = e => `<strong class="price"><bdi>${e.price}</bdi></strong>`
   const facts = e => `<p class="facts">${time(e)}${price(e)}</p>`
   const name = e => `<p class="tag">${ltr(e.tag)}</p><h2><bdi>${e.name}</bdi></h2>`
   const copy = e => `<div class="copy"><p class="stock${e.limited?' limited':''}">${ltr(e.status)}</p><p>${ltr(e.text)}</p><p class="tip">${ltr(e.tip)}</p>${e.help?help(e.help,e.helpText):''}</div>`
-  const actions = e => `<div class="actions">${urls['b'+e.id]?action('b'+e.id,e.action||'לכרטיסים',e.name):''}${action('m'+e.id,'למפה',e.name)}</div>`
+  const actions = e => {
+    const key = e.linkId || e.id
+    const [category,id,label] = e.related || []
+    return `<div class="actions">${urls['b'+key]?action('b'+key,e.action||'לכרטיסים',e.name):''}
+      ${e.more?external(urls[e.more[0]],e.more[1]+icon('out'),'pin'):''}
+      ${category?`<a class="pin" href="${path(category)}#e${id}">${label} ${arrow}</a>`:''}
+      ${action('m'+key,e.mapLabel||'למפה',e.name)}</div>`
+  }
   // 21:00–01:00 becomes a large start time with the end below it.
   const hours = e => {
     const [from,sep,to] = e.time.split(/(–| \/ )/)
     return `<p class="hours"><bdi>${from}</bdi>${to?`<span>${sep==='–'?'עד':'או'} <bdi>${to}</bdi></span>`:''}</p>`
   }
   const jump = g => `<nav class="jump" aria-label="דילוג למקום ברשימה">${g.items.map(e=>`<a href="#e${e.id}"><bdi>${e.name}</bdi><span><bdi>${e.price}</bdi></span></a>`).join('')}</nav>`
-  const sold = g => g.sold?`<aside class="sold"><h2>מה כבר אזל?</h2><div>${ltr(g.sold)}${g.id==='cruises'?action('boats','ללוח המלאי לפי ספינה'):''}</div></aside>`:''
+  const sold = g => g.sold?`<aside class="sold"><h2>מה כבר אזל?</h2><div>${ltr(g.sold)}${g.id==='cruises'?action('cables','ללוח המלאי לפי ספינה'):''}</div></aside>`:''
   const fine = '<p class="fine">המחירים בבאט לאדם, אלא אם צוין מחיר לקבוצה. הסימון <bdi>++</bdi> מציין תוספת שירות ומס. המלאי משתנה ומקום מובטח רק אחרי אישור ההזמנה.</p>'
   const half = '(max-width:820px) 100vw, 50vw'
 
   const layouts = {
-    // Four viewpoints told as full-size photo stories on a night-black page.
+    // Free viewpoints told as full-size photo stories on a night-black page.
     fireworks:g => `<div class="cover">${photo('night','100vw',{first:true,phone:'sky'})}<div class="wrap">${say()}</div></div>${stamp}
       <div class="wrap views">${g.items.map(e=>`<article class="view" id="e${e.id}"><figure>${photo(e.photo,'(max-width:820px) 100vw, 620px')}</figure>
         <div>${name(e)}${facts(e)}${copy(e)}${actions(e)}</div></article>`).join('')}
+      <aside class="showtime" id="e77"><figure>${photo('arun','(max-width:820px) 100vw, 620px')}</figure>
+        <div><p class="tag">למי שכבר מצא תצפית מול המקדש</p><h2>Wat Arun</h2>
+        <p>הקרנות על מקדש השחר מ־19:00 עד 23:45, אלף רחפנים ב־23:30 ושבע דקות של זיקוקים בחצות.</p>
+        <p class="tip">הצפייה מבחוץ חופשית. אין אישור שטה טיין או פארק נגרפירום יהיו פתוחים בחצות. המפה מסמנת את המקדש עצמו.</p>
+        ${actions({id:77,name:'Wat Arun',action:'לשעות המופע',mapLabel:'למיקום המקדש'})}</div></aside>
       <aside class="note"><h2>צריכים לחצות את הנהר?</h2><p>מ־23:20 ועד סוף הזיקוקים נעצר המעבר גם למעבורות בקטע שבין Wat Thong Thammachat לגשר טקסין. עברו גדה מבעוד מועד.</p>${help('crossing','לפרטים')}</aside></div>`,
 
-    // A street-festival poster: one block of colour, two stages.
-    city:g => `<div class="cover"><div class="wrap">${say()}<figure>${photo('asia','(max-width:820px) 100vw, 760px',{first:true})}</figure></div></div>${stamp}
+    // A street-festival poster: one block of colour, city stages.
+    city:g => `<div class="cover"><div class="wrap">${say()}<figure>${photo('central','(max-width:820px) 100vw, 760px',{first:true})}</figure></div></div>${stamp}
       <div class="wrap stages">${g.items.map(e=>`<article class="stage" id="e${e.id}"><header>${name(e)}${hours(e)}${price(e)}</header>
         <figure>${photo(e.photo,'(max-width:820px) 100vw, 360px')}</figure>${copy(e)}${actions(e)}</article>`).join('')}</div>`,
 
     // A pier timetable under one wide view of the river.
     cruises:g => `<div class="cover"><figure>${photo('fleet','100vw',{first:true})}</figure><div class="wrap">${say()}</div></div>${stamp}
-      <div class="wrap board">${jump(g)}${g.items.map(e=>`<article class="sail" id="e${e.id}">${hours(e)}<header>${name(e)}</header>${price(e)}${copy(e)}${actions(e)}</article>`).join('')}
+      <div class="wrap board">${jump(g)}${g.items.map(e=>`<article class="sail" id="e${e.id}"><figure>${photo(e.photo,'(max-width:610px) 100vw, 340px')}</figure>${hours(e)}<header>${name(e)}</header>${price(e)}${copy(e)}${actions(e)}</article>`).join('')}
       ${fine}</div><div class="aboard"><div class="wrap"><figure>${photo('deck','(max-width:820px) 100vw, 440px')}</figure>${sold(g)}</div></div>`,
 
     // Places ordered by the list, each led by its floor number.
-    roofs:g => `<div class="cover"><figure>${photo('roof',half,{first:true})}</figure>${say()}</div>${stamp}
-      <div class="wrap">${jump(g)}<div class="floors">${g.items.map(e=>`<article class="floor${e.photo?' seen':''}" id="e${e.id}">${e.photo?`<figure>${photo(e.photo,'(max-width:820px) 100vw, 480px')}</figure>`:''}
+    roofs:g => `<div class="cover"><figure>${photo('skybar',half,{first:true})}</figure>${say()}</div>${stamp}
+      <div class="wrap">${jump(g)}<div class="floors">${g.items.map(e=>`<article class="floor" id="e${e.id}"><figure>${photo(e.photo,'(max-width:820px) 100vw, 600px')}</figure>
         <p class="storey"><span>קומה</span><bdi>${e.floor}</bdi></p><div>${name(e)}${facts(e)}${copy(e)}${actions(e)}</div></article>`).join('')}</div>${sold(g)}${fine}</div>`,
 
-    // A club line-up: names first, no venue photos to fill the gaps.
-    parties:g => `<div class="cover"><div class="strip">${['party','disco','party2'].map(k=>photo(k,'(max-width:700px) 50vw, 34vw',{first:true})).join('')}</div><div class="wrap">${say()}</div></div>${stamp}
-      <div class="wrap">${jump(g)}<div class="lineup">${g.items.map(e=>`<article class="act" id="e${e.id}"><header>${name(e)}</header><div class="door">${hours(e)}${price(e)}</div>${copy(e)}${actions(e)}</article>`).join('')}</div>${fine}</div>`,
+    // A club line-up. An event without a photo of its own venue shows no photo.
+    parties:g => `<div class="cover"><figure class="club-scene">${photo('whiteparty','100vw',{first:true})}</figure><div class="wrap">${say()}</div></div>${stamp}
+      <div class="wrap">${jump(g)}<div class="lineup">${g.items.map(e=>`<article class="act" id="e${e.id}">${e.photo?`<figure>${photo(e.photo,'(max-width:610px) 100vw, 400px')}</figure>`:''}<header>${name(e)}</header><div class="door">${hours(e)}${price(e)}</div>${copy(e)}${actions(e)}</article>`).join('')}</div>${fine}</div>`,
 
     // A printed menu beside a laid table.
-    dinner:g => `<div class="cover"><figure>${photo('table',half,{first:true})}<figcaption>ערב סילבסטר על הנהר</figcaption></figure>${say()}</div>${stamp}
-      <div class="wrap menu-card">${g.items.map(e=>`<article class="course" id="e${e.id}"><header>${name(e)}</header><p class="line">${time(e)}<i></i>${price(e)}</p>${copy(e)}${actions(e)}</article>`).join('')}
-      ${fine}</div><div class="wrap table-side"><figure>${photo('table2','(max-width:820px) 100vw, 520px')}</figure>${sold(g)}</div>`,
+    dinner:g => `<div class="cover"><figure>${photo('table',half,{first:true})}</figure>${say()}</div>${stamp}
+      <div class="wrap menu-card">${g.items.map(e=>`<article class="course" id="e${e.id}"><figure>${photo(e.photo,'(max-width:800px) 100vw, 760px')}</figure><header>${name(e)}</header><p class="line">${time(e)}<i></i>${price(e)}</p>${copy(e)}${actions(e)}</article>`).join('')}
+      ${fine}</div><div class="wrap table-side">${sold(g)}</div>`,
 
-    // Two very different early evenings, side by side.
-    early:g => `<div class="cover"><div class="wrap">${say()}</div></div>
-      <div class="pair">${g.items.map((e,i)=>`<article class="side" id="e${e.id}"><figure>${photo(e.photo,half,{first:!i})}${i?'':'<figcaption>מופע חצות של EM District</figcaption>'}</figure><div>${hours(e)}${name(e)}<p class="facts">${price(e)}</p>${copy(e)}${actions(e)}</div></article>`).join('')}</div>${stamp}<div class="wrap">${fine}</div>`
+    // A chronological list with the start times visible before each description.
+    early:g => `<div class="cover"><div class="wrap">${say()}</div></div>${stamp}
+      <div class="wrap afternoons">${g.items.map((e,i)=>`<article class="outing" id="e${e.id}">
+        <figure>${photo(e.photo,'(max-width:670px) 32vw, 300px',{first:i===0})}</figure>
+        <header>${name(e)}${facts(e)}</header>
+        ${copy(e)}${actions(e)}</article>`).join('')}${fine}</div>`
+
   }
 
   const warning = (m,i) => `<section id="${m.id}" class="warning"><p class="count">${i+1}</p><figure>${photo(m.photo,'(max-width:820px) 100vw, 400px')}</figure><div class="story">
@@ -150,9 +166,9 @@
     <section class="clock">${photo('gold','(max-width:820px) 100vw, 60vw')}<div class="wrap"><h2>הערב לפי השעון</h2>
       <ol>${clock.map(([time,text,href,label])=>`<li${href?'':' class="peak"'}><time><bdi>${time}</bdi></time><p>${text}</p>${href?`<a href="${root+href.replace('/','/'+file)}">${label} ${arrow}</a>`:''}</li>`).join('')}</ol></div></section>`
 
-  const credits = () => `<details class="wrap credits"><summary>צילומים ורישיונות שימוש</summary>
-    <p>תמונות בלי קרדיט לצלם אחר הן מחומר הווידאו של Thailand As Is. שאר הצילומים נחתכו ונדחסו, וכל עיבוד מופץ ברישיון המקורי שמופיע לידו.</p>
-    <ul>${[...used].filter(k=>photos[k].by).map(k=>{const p=photos[k];return `<li>${external(p.src,esc(p.alt))} · <bdi>${esc(p.by)}</bdi> · ${external(p.url,p.license)}</li>`}).join('')}</ul></details>`
+  const credits = () => `<details class="wrap credits"><summary>מקורות הצילומים</summary>
+    <p>תמונות שלא מופיעות ברשימה הן מחומר הווידאו של Thailand As Is. שאר הצילומים נחתכו ונדחסו. כשיש רישיון חופשי הוא מופיע ליד הצילום, והעיבוד מופץ באותו רישיון.</p>
+    <ul>${[...used].filter(k=>photos[k].by).map(k=>{const p=photos[k];return `<li>${external(p.src,esc(p.alt))} · ${p.license?'':'מקור: '}<bdi>${esc(p.by)}</bdi>${p.license?' · '+external(p.url,p.license):''}</li>`}).join('')}</ul></details>`
   const body = !page ? index() : (mistakes ? advice() : layouts[page](current))+onward()
   document.body.innerHTML = TAI.header(home,nav)+switcher+`<main id="main">${body}${credits()}</main>`+
     TAI.footer(root+'../christmas-2026/'+file,root+'../../',all.map(g=>`<li><a href="${path(g.id)}">${g.label}</a></li>`).join('')).replace('יעדים','בילויים')+
