@@ -156,8 +156,8 @@ body:not([data-page]) .lead{max-width:32ch}
 
 /* ---------- cruises: a pier timetable ---------- */
 [data-page=cruises] .cover{background:var(--block);color:#fff}
-[data-page=cruises] .cover figure{height:clamp(300px,37vw,560px)}
-[data-page=cruises] .cover img{object-position:50% 84%}
+[data-page=cruises] .cover figure{height:clamp(300px,43vw,620px)}
+[data-page=cruises] .cover img{object-position:50% 80%}
 [data-page=cruises] .cover .date,[data-page=cruises] .cover .help{color:#a9e0df}
 [data-page=cruises] .say{display:grid;grid-template-columns:5fr 7fr;gap:0 56px;align-items:start;padding-block:36px 44px}
 [data-page=cruises] .say .date{grid-column:1/-1}

@@ -27,10 +27,10 @@ TAI.nyePhotos = {
  "table": {
   "alt": "שולחן ערוך עם פרחים ונרות מול הזיקוקים על הנהר",
   "w": [
-   540,
-   1080
+   560,
+   941
   ],
-  "h": 1920
+  "h": 1672
  },
  "table2": {
   "alt": "פרחים, נרות וצלחות על שולחן ארוך בערב סילבסטר",
@@ -135,11 +135,11 @@ TAI.nyePhotos = {
  "fleet": {
   "alt": "ספינות מוארות מתחת לזיקוקי סילבסטר על נהר צ׳או פראיה",
   "w": [
-   960,
-   1920
+   900,
+   1672
   ],
-  "h": 1267,
-  "by": "PEAK99",
+  "h": 941,
+  "by": "PEAK99, עם עיבוד",
   "license": "CC BY 3.0",
   "url": "https://creativecommons.org/licenses/by/3.0",
   "src": "https://commons.wikimedia.org/wiki/File:Fireworks_in_Bangkok_Thailand_2019_06.jpg"
