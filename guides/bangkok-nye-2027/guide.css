@@ -175,7 +175,7 @@ body:not([data-page]) .lead{max-width:32ch}
 .aboard{margin-top:56px;background:#dcebe9}
 .aboard .wrap{display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,5vw,72px);align-items:center}
 .aboard figure{margin-block:32px}
-.aboard figure img{object-position:50% 82%}
+.aboard figure img{object-position:50% 70%}
 .aboard .sold{padding-block:48px;max-width:52ch}
 
 /* ---------- roofs: led by the floor number ---------- */
@@ -322,6 +322,7 @@ summary{cursor:pointer}
   [data-page=cruises] .say h1{margin-top:8px}
   .aboard .wrap{grid-template-columns:1fr}
   .aboard .wrap{gap:0}
+  .aboard figure{width:min(100%,520px);justify-self:center}
   .aboard .sold{padding-block:0 40px}
   .floors{grid-template-columns:1fr}
   .floor:is(:first-child,:last-child){grid-template-columns:1fr}
@@ -428,7 +429,8 @@ main .cover figure{border-radius:0 0 20px 20px}
 [data-page=city] .cover figure,[data-page=mistakes] .cover figure{border-radius:18px}
 main :is(.view,.showtime,.stage,.sail,.floor,.act,.course,.outing,.warning,.aboard) figure{align-self:start;aspect-ratio:var(--shape,1)}
 .view,.showtime{--shape:5/4}
-.sail,.act,.aboard{--shape:4/3}
+.sail,.act{--shape:4/3}
+.aboard{--shape:4/5}
 .floor{--shape:3/2}
 .course{--shape:8/5}
 main :is(.view,.showtime,.outing,.aboard) figure{align-self:center}
