@@ -128,7 +128,7 @@
 
     // Two very different early evenings, side by side.
     early:g => `<div class="cover"><div class="wrap">${say()}</div></div>
-      <div class="pair">${g.items.map((e,i)=>`<article class="side" id="e${e.id}"><figure>${photo(e.photo,half,{first:!i})}</figure><div>${hours(e)}${name(e)}<p class="facts">${price(e)}</p>${copy(e)}${actions(e)}</div></article>`).join('')}</div>${stamp}<div class="wrap">${fine}</div>`
+      <div class="pair">${g.items.map((e,i)=>`<article class="side" id="e${e.id}"><figure>${photo(e.photo,half,{first:!i})}${i?'':'<figcaption>מופע חצות של EM District</figcaption>'}</figure><div>${hours(e)}${name(e)}<p class="facts">${price(e)}</p>${copy(e)}${actions(e)}</div></article>`).join('')}</div>${stamp}<div class="wrap">${fine}</div>`
   }
 
   const warning = (m,i) => `<section id="${m.id}" class="warning"><p class="count">${i+1}</p><figure>${photo(m.photo,'(max-width:820px) 100vw, 400px')}</figure><div class="story">

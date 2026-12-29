@@ -192,7 +192,7 @@ TAI.nye = [
     id:'early',label:'לפני חצות',caption:'ספירה לילדים או ערב אגרוף תאילנדי',cover:'fight',title:'כשלא רוצים לחכות לחצות',
     intro:'אפשר לספור לאחור עם הילדים כבר בשמונה או לתפוס ערב של קרבות אגרוף תאילנדי.',
     items:[
-      {id:4,photo:'quartier',name:'EmQuartier',tag:'ספירה לאחור לילדים',time:'20:00',price:'חינם',status:'אירוע פתוח למשפחות',
+      {id:4,photo:'emdistrict',name:'EmQuartier',tag:'ספירה לאחור לילדים',time:'20:00',price:'חינם',status:'אירוע פתוח למשפחות',
        text:'מגיעים ל־Quartier Parc בקומת M של EmQuartier, ליד BTS Phrom Phong. הספירה המוקדמת מיועדת לילדים.',
        tip:'מופע הרחפנים והזיקוקים של EM District מתקיים בחצות. אם אתם חוזרים למלון אחרי ספירת הילדים, תפספסו אותו.',action:'לתוכנית'},
       {id:70,photo:'fight',name:'Rajadamnern',tag:'אגרוף תאילנדי',time:'18:00–21:30',price:'1,000 ฿',status:'נשאר רק היציע העליון',limited:true,

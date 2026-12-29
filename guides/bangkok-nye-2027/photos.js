@@ -216,17 +216,13 @@ TAI.nyePhotos = {
   "url": "https://creativecommons.org/licenses/by-sa/4.0",
   "src": "https://commons.wikimedia.org/wiki/File:SamyanMitrtown102019night.jpg"
  },
- "quartier": {
-  "alt": "Quartier Parc ב־EmQuartier בקישוטי החורף",
+ "emdistrict": {
+  "alt": "זיקוקים ורחפנים מעל EmQuartier בליל סילבסטר, והקהל ברחוב ובפארק למטה",
   "w": [
    540,
-   1080
+   941
   ],
-  "h": 1352,
-  "by": "กสิณธร ราชโอรส",
-  "license": "CC BY-SA 4.0",
-  "url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "src": "https://commons.wikimedia.org/wiki/File:%E0%B8%A8%E0%B8%B9%E0%B8%99%E0%B8%A2%E0%B9%8C%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B9%89%E0%B8%B2%E0%B8%94%E0%B8%B4_%E0%B9%80%E0%B8%AD%E0%B9%87%E0%B8%A1%E0%B8%84%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B9%8C_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%A7%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%B2_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_The_Emquartier,Vadhana,Bangkok_(3).jpg"
+  "h": 1238
  },
  "fight": {
   "alt": "קרב אגרוף תאילנדי בזירה של ראג׳דמנרן",
