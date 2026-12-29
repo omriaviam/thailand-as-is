@@ -147,7 +147,7 @@
 
   }
 
-  const warning = (m,i) => `<section id="${m.id}" class="warning"><p class="count">${i+1}</p><figure>${photo(m.photo,'(max-width:820px) 100vw, 400px')}</figure><div class="story">
+  const warning = (m,i) => `<section id="${m.id}" class="warning"><figure>${photo(m.photo,'(max-width:820px) 100vw, 480px')}</figure><div class="story"><p class="count">${i+1}</p>
     <h2>${m.title}</h2><p class="risk">${ltr(m.risk)}</p>
     <h3>מה עושים?</h3><p>${ltr(m.fix)}</p>
     ${m.steps?`<dl>${m.steps.map(([title,text])=>`<div><dt><bdi>${title}</bdi></dt><dd>${ltr(text)}</dd></div>`).join('')}</dl>`:''}
@@ -155,7 +155,7 @@
     <div class="actions">${m.links.map(([key,label])=>key.startsWith('#')?`<a class="help" href="${path(key.slice(1))}">${label} ${arrow}</a>`:action(key,label)).join('')}</div>
     </div></section>`
   const advice = () => `<div class="cover"><div class="wrap"><div class="say">${date}<h1><b>8</b> טעויות בסילבסטר בבנגקוק</h1>
-      <p class="lead">מה עושים לפני שיוצאים, מה בודקים לפני שמשלמים ואיך חוזרים למלון אחרי חצות.</p></div><figure>${photo('ride','(max-width:820px) 100vw, 420px',{first:true})}</figure></div></div>${stamp}
+      <p class="lead">מה עושים לפני שיוצאים, מה בודקים לפני שמשלמים ואיך חוזרים למלון אחרי חצות.</p></div><figure>${photo('stuck','(max-width:820px) 100vw, 600px',{first:true})}</figure></div></div>${stamp}
     <div class="wrap advice"><nav id="list" aria-label="דילוג לטעות"><ol>${mistakes.map((m,i)=>`<li><a href="#${m.id}">${['ICONSIAM','איפה עומדים','מוניות ורכבות','הזמנה מראש','שיט','חציית הנהר','CentralWorld','כרטיס לגג'][i]}</a></li>`).join('')}</ol></nav>
     ${mistakes.map(warning).join('')}</div>`
 

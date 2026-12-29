@@ -246,8 +246,8 @@ body:not([data-page]) .lead{max-width:32ch}
 [data-page=early] .fine{margin-top:0}
 
 /* ---------- eight mistakes: numbered notes ---------- */
-[data-page=mistakes] .cover .wrap{display:grid;grid-template-columns:8fr 4fr;gap:clamp(24px,4vw,56px);align-items:end;padding-top:48px}
-[data-page=mistakes] .cover figure img{aspect-ratio:4/5;object-position:50% 40%}
+[data-page=mistakes] .cover .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center;padding-top:48px}
+[data-page=mistakes] .cover figure img{aspect-ratio:5/4}
 [data-page=mistakes] .say h1{font-size:clamp(46px,6.2vw,88px)}
 .say h1 b{font-weight:500;font-size:2.6em;line-height:.76;display:block;color:var(--mark);margin-bottom:.12em}
 .advice{--wrap:1100px}
@@ -256,8 +256,8 @@ body:not([data-page]) .lead{max-width:32ch}
 #list li::marker{color:var(--mark);font-weight:500}
 #list a{display:inline-flex;align-items:center;min-height:44px;font:500 17px var(--font-head);text-decoration:none}
 #list a:hover{text-decoration:underline;text-underline-offset:5px}
-.warning{display:grid;grid-template-columns:64px minmax(0,4fr) minmax(0,8fr);gap:0 clamp(20px,3.4vw,44px);padding-block:64px;border-bottom:1px solid var(--rule)}
-.count{font:500 72px/.8 var(--font-head);color:var(--mark)}
+.warning{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:0 clamp(28px,4.4vw,64px);padding-block:64px;border-bottom:1px solid var(--rule)}
+.count{font:500 72px/.8 var(--font-head);color:var(--mark);margin-bottom:24px}
 
 .story{max-width:640px}
 .story h2{font-size:clamp(30px,3.3vw,44px)}
@@ -330,9 +330,7 @@ summary{cursor:pointer}
   [data-page=dinner] .cover figure{height:min(118vw,620px)}
   [data-page=roofs] .cover figure{order:0;height:min(104vw,560px)}
   [data-page=roofs] .cover .say{padding:32px 20px 40px}
-  .warning{grid-template-columns:44px 1fr;gap:20px 12px;padding-block:44px}
-  .warning figure{grid-column:2}
-  .story{grid-column:1/-1;max-width:none}
+  .warning{padding-block:44px}
   .count{font-size:56px}
   #list ol{columns:2}
 }
@@ -407,7 +405,6 @@ summary{cursor:pointer}
   .course{padding-block:36px}
   .line{font-size:18px}
   [data-page=mistakes] .cover .wrap{grid-template-columns:1fr;padding-top:28px;gap:8px}
-  [data-page=mistakes] .cover figure img{aspect-ratio:1}
   [data-page=mistakes] .say h1{font-size:clamp(38px,11vw,50px)}
   .risk{font-size:18px}
 }
@@ -436,9 +433,10 @@ main :is(.view,.showtime,.stage,.sail,.floor,.act,.course,.outing,.warning,.aboa
 .course{--shape:8/5}
 main :is(.view,.showtime,.outing,.aboard) figure{align-self:center}
 .stage figure img{aspect-ratio:auto}
-.warning#iconsiam img{object-position:50% 86%}
-.warning#view img{object-position:50% 38%}
-.warning#return img{object-position:50% 70%}
+/* The photo stays in view beside the longer notes. */
+.warning{--shape:4/5}
+@media(min-width:611px){main .warning figure{position:sticky;top:88px}}
+@media(max-width:610px){.warning{grid-template-columns:1fr;gap:28px}}
 .stage h2,.floor h2,.act h2,.course h2{overflow-wrap:anywhere}
 @media(min-width:821px){.stage h2{font-size:clamp(30px,3.35vw,48px)}}
 @media(min-width:611px) and (max-width:1000px){.stage h2{font-size:clamp(25px,3.4vw,34px)}}
