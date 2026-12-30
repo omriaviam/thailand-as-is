@@ -99,7 +99,7 @@
   }
   const jump = g => `<nav class="jump" aria-label="דילוג למקום ברשימה">${g.items.map(e=>`<a href="#e${e.id}"><bdi>${e.name}</bdi><span><bdi>${e.price}</bdi></span></a>`).join('')}</nav>`
   const sold = g => g.sold?`<aside class="sold"><h2>מה כבר אזל?</h2><div>${ltr(g.sold)}${g.id==='cruises'?`<div class="actions">${action('boats','ללוח המוכר לפי ספינה')}<a class="help" href="${path('early')}#e99">לארוחות הערב על הנהר ${arrow}</a></div>`:''}</div></aside>`:''
-  const fine = '<p class="fine">המחירים בבאט לאדם, אלא אם צוין מחיר לקבוצה. הסימון <bdi>++</bdi> מציין תוספת שירות ומס. ״בזמן הבדיקה״ פירושו 30 בדצמבר 2026, בין 12:28 ל־16:10 בבנגקוק. המלאי משתנה ומקום מובטח רק אחרי אישור ההזמנה.</p>'
+  const fine = '<p class="fine">המחירים בבאט לאדם, אלא אם צוין מחיר לקבוצה. הסימון <bdi>++</bdi> מציין תוספת שירות ומס. ״בזמן הבדיקה״ פירושו 30 בדצמבר 2026, בין 12:28 ל־17:51 בבנגקוק. המלאי משתנה ומקום מובטח רק אחרי אישור ההזמנה.</p>'
   const half = '(max-width:820px) 100vw, 50vw'
 
   const layouts = {
