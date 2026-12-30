@@ -77,7 +77,7 @@
 
   /* ---------- parts every category page arranges in its own way ---------- */
   const date = '<p class="date"><time datetime="2026-12-31">יום חמישי · 31 בדצמבר 2026</time></p>'
-  const stamp = `<div class="wrap stamp"><img src="${root}../../shared/omri.jpg" width="44" height="44" alt=""><p><b>עמרי · Thailand As Is</b><span>עודכן ב־29.12.2026 · שעון בנגקוק</span></p></div>`
+  const stamp = `<div class="wrap stamp"><img src="${root}../../shared/omri.jpg" width="44" height="44" alt=""><p><b>עמרי · Thailand As Is</b><span>עודכן ב־30.12.2026 · שעון בנגקוק</span></p></div>`
   const say = title => `<div class="say">${date}<h1>${title||current.title}</h1><p class="lead">${current.intro}</p>${current.help?help(current.help,current.helpText):''}</div>`
   const time = e => `<span class="time">${e.arrival?'הגעה ':e.collection?'חלוקה ':''}<bdi>${ltr(e.time)}</bdi></span>`
   const price = e => `<strong class="price"><bdi>${e.price}</bdi></strong>`
@@ -88,7 +88,7 @@
     const key = e.linkId || e.id
     const [category,id,label] = e.related || []
     return `<div class="actions">${urls['b'+key]?action('b'+key,e.action||'לכרטיסים',e.name):''}
-      ${e.more?external(urls[e.more[0]],e.more[1]+icon('out'),'pin'):''}
+      ${(e.more||[]).map((k,i,m)=>i%2?'':external(urls[k],m[i+1]+icon('out'),'pin')).join('')}
       ${category?`<a class="pin" href="${path(category)}#e${id}">${label} ${arrow}</a>`:''}
       ${action('m'+key,e.mapLabel||'למפה',e.name)}</div>`
   }
@@ -98,8 +98,8 @@
     return `<p class="hours"><bdi>${from}</bdi>${to?`<span>${sep==='–'?'עד':'או'} <bdi>${to}</bdi></span>`:''}</p>`
   }
   const jump = g => `<nav class="jump" aria-label="דילוג למקום ברשימה">${g.items.map(e=>`<a href="#e${e.id}"><bdi>${e.name}</bdi><span><bdi>${e.price}</bdi></span></a>`).join('')}</nav>`
-  const sold = g => g.sold?`<aside class="sold"><h2>מה כבר אזל?</h2><div>${ltr(g.sold)}${g.id==='cruises'?action('cables','ללוח המלאי לפי ספינה'):''}</div></aside>`:''
-  const fine = '<p class="fine">המחירים בבאט לאדם, אלא אם צוין מחיר לקבוצה. הסימון <bdi>++</bdi> מציין תוספת שירות ומס. המלאי משתנה ומקום מובטח רק אחרי אישור ההזמנה.</p>'
+  const sold = g => g.sold?`<aside class="sold"><h2>מה כבר אזל?</h2><div>${ltr(g.sold)}${g.id==='cruises'?`<div class="actions">${action('boats','ללוח המוכר לפי ספינה')}<a class="help" href="${path('early')}#e99">לארוחות הערב על הנהר ${arrow}</a></div>`:''}</div></aside>`:''
+  const fine = '<p class="fine">המחירים בבאט לאדם, אלא אם צוין מחיר לקבוצה. הסימון <bdi>++</bdi> מציין תוספת שירות ומס. ״בזמן הבדיקה״ פירושו 30 בדצמבר 2026, בין 12:28 ל־14:00 בבנגקוק. המלאי משתנה ומקום מובטח רק אחרי אישור ההזמנה.</p>'
   const half = '(max-width:820px) 100vw, 50vw'
 
   const layouts = {
@@ -110,7 +110,7 @@
       <aside class="showtime" id="e77"><figure>${photo('arun','(max-width:820px) 100vw, 620px')}</figure>
         <div><p class="tag">למי שכבר מצא תצפית מול המקדש</p><h2>Wat Arun</h2>
         <p>הקרנות על מקדש השחר מ־19:00 עד 23:45, אלף רחפנים ב־23:30 ושבע דקות של זיקוקים בחצות.</p>
-        <p class="tip">הצפייה מבחוץ חופשית. אין אישור שטה טיין או פארק נגרפירום יהיו פתוחים בחצות. המפה מסמנת את המקדש עצמו.</p>
+        <p class="tip">צופים מהגדה שממול, רק במקום שמותר לעמוד בו. אין אישור שטה טיין או פארק נגרפירום יהיו פתוחים בחצות, או שאפשר להיכנס למקדש. המפה מסמנת את המקדש עצמו.</p>
         ${actions({id:77,name:'Wat Arun',action:'לשעות המופע',mapLabel:'למיקום המקדש'})}</div></aside>
       <aside class="note"><h2>צריכים לחצות את הנהר?</h2><p>מ־23:20 ועד סוף הזיקוקים נעצר המעבר גם למעבורות בקטע שבין Wat Thong Thammachat לגשר טקסין. עברו גדה מבעוד מועד.</p>${help('crossing','לפרטים')}</aside></div>`,
 
@@ -135,7 +135,7 @@
 
     // A printed menu beside a laid table.
     dinner:g => `<div class="cover"><figure>${photo('table',half,{first:true})}</figure>${say()}</div>${stamp}
-      <div class="wrap menu-card">${g.items.map(e=>`<article class="course" id="e${e.id}"><figure>${photo(e.photo,'(max-width:800px) 100vw, 760px')}</figure><header>${name(e)}</header><p class="line">${time(e)}<i></i>${price(e)}</p>${copy(e)}${actions(e)}</article>`).join('')}
+      <div class="wrap menu-card">${g.items.map(e=>`<article class="course" id="e${e.id}">${e.photo?`<figure>${photo(e.photo,'(max-width:800px) 100vw, 760px')}</figure>`:''}<header>${name(e)}</header><p class="line">${time(e)}<i></i>${price(e)}</p>${copy(e)}${actions(e)}</article>`).join('')}
       ${fine}</div><div class="wrap table-side">${sold(g)}</div>`,
 
     // A chronological list with the start times visible before each description.

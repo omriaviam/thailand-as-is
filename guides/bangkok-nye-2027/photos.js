@@ -1058,5 +1058,101 @@ TAI.nyePhotos = {
   "h": 1176,
   "by": "Hungry Hub",
   "src": "https://web.hungryhub.com/ja/restaurants/redsquare-rooftop-bar-at-novotel-bangkok-sukhumvit-4/reviews/BEX3D/web"
+ },
+ "seacon": {
+  "alt": "קניון Seacon Square מואר בלילה מעל כביש סרינאקארין",
+  "w": [
+   480,
+   960
+  ],
+  "h": 960,
+  "by": "Peargunn",
+  "license": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Seacon_Square,_BKK.jpg"
+ },
+ "changchui": {
+  "alt": "המטוס של ChangChui בלילה",
+  "w": [
+   400,
+   576
+  ],
+  "h": 576,
+  "by": "mlcastle",
+  "license": "CC BY-SA 2.0",
+  "url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "src": "https://www.flickr.com/photos/66458073@N00/48958348377"
+ },
+ "prayoon": {
+  "alt": "הסטופה הלבנה של Wat Prayurawongsawat עם ערב",
+  "w": [
+   480,
+   960
+  ],
+  "h": 960,
+  "by": "Nawit science",
+  "license": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:022-Wat_Prayurawongsawas.jpg"
+ },
+ "watpho": {
+  "alt": "סטופות מוזהבות ומוארות ב־Wat Pho בלילה",
+  "w": [
+   480,
+   960
+  ],
+  "h": 960,
+  "by": "Photo Dharma",
+  "license": "CC BY 2.0",
+  "url": "https://creativecommons.org/licenses/by/2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:016_Chedis_at_Night_(9158288816).jpg"
+ },
+ "suanmokkh": {
+  "alt": "ארכיון בודהדסה ליד האגם, מבט מהדשא",
+  "w": [
+   480,
+   960
+  ],
+  "h": 960,
+  "by": "sitsadako",
+  "license": "CC BY 3.0",
+  "url": "https://creativecommons.org/licenses/by/3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:%E0%B8%AB%E0%B8%AD%E0%B8%88%E0%B8%94%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%AB%E0%B8%95%E0%B8%B8_%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%97%E0%B8%B2%E0%B8%AA%E0%B8%A0%E0%B8%B4%E0%B8%81%E0%B8%82%E0%B8%B8_%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%9B%E0%B8%B1%E0%B8%8D%E0%B9%82%E0%B8%8D_-_panoramio.jpg"
+ },
+ "buddhaisawan": {
+  "alt": "אולם בודהאיסוואן במוזיאון הלאומי של בנגקוק",
+  "w": [
+   640,
+   1280
+  ],
+  "h": 960,
+  "by": "Photo Dharma",
+  "license": "CC BY 2.0",
+  "url": "https://creativecommons.org/licenses/by/2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:001_Buddhaisawan_Temple_Facade_(34409149914).jpg"
+ },
+ "hualamphong": {
+  "alt": "האולם המרכזי של תחנת Hua Lamphong",
+  "w": [
+   640,
+   1280
+  ],
+  "h": 960,
+  "by": "Christophe95",
+  "license": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Hall_of_the_Hua_Lamphong_Railway_Station.jpg"
+ },
+ "yodpiman": {
+  "alt": "טיילת Yodpiman מהנהר בשקיעה",
+  "w": [
+   640,
+   1280
+  ],
+  "h": 960,
+  "by": "Tris T7",
+  "license": "CC BY 3.0",
+  "url": "https://creativecommons.org/licenses/by/3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%B2_Choapraya_River_of_Thailand_Photographed_by_Trisorn_Triboon-52.jpg"
  }
 }
