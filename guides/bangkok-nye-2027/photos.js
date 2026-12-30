@@ -1154,5 +1154,25 @@ TAI.nyePhotos = {
   "license": "CC BY 3.0",
   "url": "https://creativecommons.org/licenses/by/3.0",
   "src": "https://commons.wikimedia.org/wiki/File:%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%B2_Choapraya_River_of_Thailand_Photographed_by_Trisorn_Triboon-52.jpg"
+ },
+ "horizon": {
+  "alt": "הספינה New Horizon מוארת בלילה ליד גשר קרונגתפ",
+  "w": [
+   640,
+   1280
+  ],
+  "h": 960,
+  "by": "GetYourGuide",
+  "src": "https://www.getyourguide.com/bangkok-l169/bangkok-premium-dinner-buffet-on-the-new-horizon-cruise-t911454/"
+ },
+ "island": {
+  "alt": "אורחים עולים בערב לספינה הכתומה של Bangkok Island",
+  "w": [
+   600,
+   1200
+  ],
+  "h": 900,
+  "by": "Bangkok Island",
+  "src": "https://bangkokisland.com/"
  }
 }
