@@ -41,12 +41,14 @@ TAI.nyePhotos = {
   "h": 960
  },
  "deck": {
-  "alt": "ארוחה על סיפון פתוח מול ICONSIAM המואר",
+  "alt": "ספינות ארוחת ערב מוארות ומלאות אורחים על ה־Chao Phraya בלילה",
   "w": [
-   600,
-   1086
+   724,
+   1448
   ],
-  "h": 1448
+  "h": 905,
+  "by": "Headout",
+  "src": "https://cdn-imgix.headout.com/media/images/d3e93f4f98a8747f79100625e65ee13e-10466-Bangkok-ChaoPhrayaPrincessCruisewithLiveMusic-Dinner-11.jpg"
  },
  "roof": {
   "alt": "רוקדים על גג פתוח מעל אורות בנגקוק",
@@ -75,10 +77,10 @@ TAI.nyePhotos = {
  "disco": {
   "alt": "כדור מראות וצינורות ניאון מעל קהל במסיבת סילבסטר",
   "w": [
-   540,
-   1080
+   543,
+   1086
   ],
-  "h": 1920
+  "h": 1448
  },
  "ticket": {
   "alt": "מספר תור לרחבה של ICONSIAM",
@@ -135,10 +137,10 @@ TAI.nyePhotos = {
  "fleet": {
   "alt": "ספינות מוארות מתחת לזיקוקי סילבסטר על נהר צ׳או פראיה",
   "w": [
-   900,
-   1672
+   724,
+   1448
   ],
-  "h": 941,
+  "h": 814,
   "by": "PEAK99, עם עיבוד",
   "license": "CC BY 3.0",
   "url": "https://creativecommons.org/licenses/by/3.0",
@@ -908,13 +910,14 @@ TAI.nyePhotos = {
   "src": "https://akaraskyhanuman.com/experiences/hanuman-cinema"
  },
  "paragontree": {
-  "alt": "עץ חג המולד והכניסה לסיאם פרגון בערב",
+  "alt": "שועל אור ענק מהתהלוכה של Siam Paragon בתוך הקהל",
   "w": [
-   720
+   724,
+   1448
   ],
-  "h": 720,
-  "by": "YouTube",
-  "src": "https://www.youtube.com/watch?v=h19eYfkz17c"
+  "h": 966,
+  "by": "Matichon",
+  "src": "https://www.matichon.co.th/lifestyle/news_6027243"
  },
  "mbkhon": {
   "alt": "רקדן קוֹן בדמות האנומאן, במסכה ובתלבושת מסורתית",
@@ -1024,12 +1027,14 @@ TAI.nyePhotos = {
   "h": 1176
  },
  "earlyboat": {
-  "alt": "סועדים על סיפון של שיט ארוחת ערב מול ICONSIAM",
+  "alt": "ספינות ארוחת ערב מוארות ומלאות אורחים על ה־Chao Phraya בלילה",
   "w": [
-   600,
-   941
+   724,
+   1448
   ],
-  "h": 1176
+  "h": 905,
+  "by": "Headout",
+  "src": "https://cdn-imgix.headout.com/media/images/d3e93f4f98a8747f79100625e65ee13e-10466-Bangkok-ChaoPhrayaPrincessCruisewithLiveMusic-Dinner-11.jpg"
  },
  "ferry": {
   "alt": "מעבורת חוצה את נהר הצ׳או פראיה בשקיעה",
@@ -1074,10 +1079,10 @@ TAI.nyePhotos = {
  "changchui": {
   "alt": "המטוס של ChangChui בלילה",
   "w": [
-   400,
-   576
+   627,
+   1254
   ],
-  "h": 576,
+  "h": 1254,
   "by": "mlcastle",
   "license": "CC BY-SA 2.0",
   "url": "https://creativecommons.org/licenses/by-sa/2.0",
@@ -1132,16 +1137,14 @@ TAI.nyePhotos = {
   "src": "https://commons.wikimedia.org/wiki/File:001_Buddhaisawan_Temple_Facade_(34409149914).jpg"
  },
  "hualamphong": {
-  "alt": "האולם המרכזי של תחנת Hua Lamphong",
+  "alt": "קטר Hogwarts Express, ינשוף ועץ חג מולד בתחנת Hua Lamphong",
   "w": [
-   640,
-   1280
+   720,
+   1440
   ],
-  "h": 960,
-  "by": "Christophe95",
-  "license": "CC BY-SA 4.0",
-  "url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "src": "https://commons.wikimedia.org/wiki/File:Hall_of_the_Hua_Lamphong_Railway_Station.jpg"
+  "h": 1080,
+  "by": "Time Out Bangkok",
+  "src": "https://www.timeout.com/bangkok/news/harry-potter-bangkok-122826"
  },
  "yodpiman": {
   "alt": "טיילת Yodpiman מהנהר בשקיעה",
