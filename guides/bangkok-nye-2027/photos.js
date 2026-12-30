@@ -1174,5 +1174,29 @@ TAI.nyePhotos = {
   "h": 900,
   "by": "Bangkok Island",
   "src": "https://bangkokisland.com/"
+ },
+ "promenade": {
+  "alt": "טיילת אסיאטיק בלילה, עם השלט והגלגל הענק",
+  "w": [
+   640,
+   1280
+  ],
+  "h": 1024,
+  "by": "chee.hong",
+  "license": "CC BY 2.0",
+  "url": "https://creativecommons.org/licenses/by/2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Asiatique_(11384515613).jpg"
+ },
+ "asiasign": {
+  "alt": "השלט של אסיאטיק מואר מעל המחסנים הישנים בשעת ערב",
+  "w": [
+   640,
+   1280
+  ],
+  "h": 1280,
+  "by": "Boonlert",
+  "license": "CC0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Asiatique_The_Riverfront_39.jpg"
  }
 }
