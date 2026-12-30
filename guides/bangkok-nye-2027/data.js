@@ -113,7 +113,11 @@ TAI.nyeLinks = {
   "b145": "https://www.click2gothailand.com/tours/01159?date=2026-12-31",
   "m145": "https://www.google.com/maps/search/?api=1&query=Yodpiman%20Riverwalk&query_place_id=ChIJi8aGSwOZ4jAR_VG0EV0oKII",
   "b147": "https://megatix.in.th/events/new-years-eve-countdown-by-the-river-montien-riverside-hotel",
-  "m147": "https://www.google.com/maps/search/?api=1&query=Montien+Riverside+Hotel+Bangkok"
+  "m147": "https://www.google.com/maps/search/?api=1&query=Montien+Riverside+Hotel+Bangkok",
+  "b148": "https://www.ticket2attraction.com/discount-tickets/new-horizon-dinner-cruise-new-year-eve/",
+  "m148": "https://www.google.com/maps/search/?api=1&query=Terminal%2021%20Rama%203&query_place_id=ChIJGRzQ52Sj4jARbBtNZ_DgFWg",
+  "b149": "https://bangkokisland.com/event/nye-2027-boat-party/",
+  "m149": "https://www.google.com/maps/search/?api=1&query=Ratchawong%20Pier%20Bangkok"
 }
 
 // "limited" marks places that depend on a quota, a last release or written confirmation.
@@ -183,7 +187,7 @@ TAI.nye = [
   },
   {
     id:'cruises',label:'שיט בחצות',caption:'איך בוחרים סבב ומוודאים מקום',cover:'rivership',title:'על הנהר בחצות',
-    intro:'בהפלגות האלה נשארים על המים אחרי חצות. הקישורים נפתחים בתאריך 31 בדצמבר. בטבלת אזורי הישיבה חפשו את השורה שכתוב בה COUNTDOWN, כי שורה אחת מעליה עשויה להופיע ארוחה מוקדמת באותה ספינה. לפני התשלום בקשו אישור לאזור הישיבה, לרציף ולתנאי הביטול.',
+    intro:'בהפלגות האלה נשארים על המים אחרי חצות. בדקו שבחרתם בתאריך 31 בדצמבר ובסבב הספירה: באותה ספינה יש לפעמים גם ארוחה מוקדמת, ובטבלאות אזורי הישיבה סבב החצות מסומן COUNTDOWN. לפני התשלום בקשו אישור לאזור הישיבה, לרציף ולתנאי הביטול.',
     help:'cruise',helpText:'איך מזהים את הסבב הנכון?',
     items:[
       {id:145,photo:'yodpiman',name:'Bangkok Chaophraya II',tag:'Yodpiman River Walk · רציף D4',time:'21:30–01:00',price:'10,900 ฿',status:'בזמן הבדיקה היו פנויים שלושה אזורים ממוזגים',
@@ -192,11 +196,17 @@ TAI.nye = [
       {id:30,photo:'cpcruise',name:'Bangkok Chaophraya I',tag:'Yodpiman River Walk · רציף D4',time:'21:15–00:45',price:'9,900 ฿',status:'בזמן הבדיקה נשאר רק מרכז קומה 1',limited:true,
        text:'בופה, בר ומופע תאילנדי. נשארו מקומות רק במרכז האולם הממוזג בקומה 1. ילדים בגיל 4–10 משלמים 7,500 באט. נרשמים בין 19:15 ל־21:00.',
        tip:'ודאו שבחרתם בספינה I ואל תבנו על מושב ליד החלון. בספינה II היו יותר אזורים פנויים. אין החזר.',action:'לבחירת הסבב'},
+      {id:148,name:'New Horizon',tag:'Terminal 21 Rama 3',time:'21:45–00:45',price:'15,000 ฿',status:'בזמן הבדיקה היה פנוי רק הסיפון העליון',limited:true,
+       text:'ספינה קטנה יחסית עם בופה תאילנדי ובינלאומי, בירה מהחבית, יין, שתייה קלה ומוזיקה חיה. המקומות שנשארו הם בסיפון העליון, פתוח לאוויר ועם גג. האולם הממוזג מלא. ילדים בגיל 4–10 משלמים 11,000 באט, ועד גיל 3 חינם.',
+       tip:'שעת החזרה לא זהה בכל האתרים. לפני התשלום בקשו אותה בכתב ובדקו את תנאי הביטול.',action:'לכרטיסים'},
       {id:114,photo:'orchid',name:'White Orchid 3',tag:'ריבר סיטי · רציף 3',time:'20:45–01:00',price:'3,900 ฿',status:'לא אומת. בקשו אישור מושב בכתב',limited:true,
        text:'בופה עם סושי ופירות ים. לפי המוכר נשארו מקומות באמצע האולם הממוזג בקומה 1, אבל בטבלת אזורי הישיבה שלו אין שורה ל־31 בדצמבר. מחיר לילדים בגיל 4–10 הוא 3,300 באט. נרשמים ברציף 3 בין 18:30 ל־20:30 וחוזרים לרציף 1.',
-       tip:'בחרו <bdi>River City · White Orchid 3 · Dinner-A</bdi> בשעה 20:45 גם אם הכותרת מציינת אסיאטיק. לפני התשלום בקשו אישור מושב בכתב. White Orchid 1 מלאה לפי המוכר.',action:'לבחירת הסבב'}
+       tip:'בחרו <bdi>River City · White Orchid 3 · Dinner-A</bdi> בשעה 20:45 גם אם הכותרת מציינת אסיאטיק. לפני התשלום בקשו אישור מושב בכתב. White Orchid 1 מלאה לפי המוכר.',action:'לבחירת הסבב'},
+      {id:149,name:'Bangkok Island Boat Party',tag:'מסיבה על הנהר · רציף Ratchawong',time:'21:00–01:00',price:'3,000 ฿',status:'לא אומת. בזמן הבדיקה לא נמכרו כרטיסים באתרים',limited:true,
+       text:'מסיבה על ספינה עם תקליטנים וקריוקי, משקה קבלת פנים ומזנון קל, והזיקוקים בחצות מהנהר. מגיל 20 בלבד. עולים מ־20:00 ברציף Ratchawong ולא ברציף הרגיל של Bangkok Island. אין חניה ברציף.',
+       tip:'לפי המארגן לא מוכרים כרטיסים ברציף, אז אל תגיעו בלי כרטיס מאושר. המארגן מגדיר את המסיבה 420 friendly, כלומר ידידותית לקנאביס.',action:'לדף המארגן'}
     ],
-    sold:'<p>אצל המוכר שבדקתי מלאות הפלגות הספירה של Alangka, The Planet, Luxury White, Smile Riverside ו־Riverside Kinlen. גם Horizon Cruise של Shangri-La מלאה.</p><p><b>איפה עומדים בחצות?</b> הספינות מתכנסות ליד ICONSIAM בערך בין 23:45 ל־00:15. מהאולם אפשר לצאת לסיפון הפתוח, אבל צפוף שם והזווית משתנה בין הספינות.</p><p><b>מעדיפים לחזור לפני חצות?</b> ארבע הפלגות עם ארוחת ערב יוצאות בין 17:00 ל־18:15, במחיר נמוך בהרבה.</p>'
+    sold:'<p>אצל המוכר שבדקתי מלאות הפלגות הספירה של Alangka, The Planet, Luxury White, Smile Riverside ו־Riverside Kinlen. מלאות גם Horizon Cruise של Shangri-La וסבב החצות של Manohra באנטרה.</p><p><b>איפה עומדים בחצות?</b> הספינות מתכנסות ליד ICONSIAM בערך בין 23:45 ל־00:15. מהאולם אפשר לצאת לסיפון הפתוח, אבל צפוף שם והזווית משתנה בין הספינות.</p><p><b>מעדיפים לחזור לפני חצות?</b> ארבע הפלגות עם ארוחת ערב יוצאות בין 17:00 ל־18:15, במחיר נמוך בהרבה.</p>'
   },
   {
     id:'roofs',label:'ברים על הגג',caption:'עשרה גגות ותצפיות מעל העיר',cover:'skytile',title:'גגות וטרסות',

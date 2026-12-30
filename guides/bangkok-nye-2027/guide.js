@@ -99,7 +99,7 @@
   }
   const jump = g => `<nav class="jump" aria-label="דילוג למקום ברשימה">${g.items.map(e=>`<a href="#e${e.id}"><bdi>${e.name}</bdi><span><bdi>${e.price}</bdi></span></a>`).join('')}</nav>`
   const sold = g => g.sold?`<aside class="sold"><h2>מה כבר אזל?</h2><div>${ltr(g.sold)}${g.id==='cruises'?`<div class="actions">${action('boats','ללוח המוכר לפי ספינה')}<a class="help" href="${path('early')}#e99">לארוחות הערב על הנהר ${arrow}</a></div>`:''}</div></aside>`:''
-  const fine = '<p class="fine">המחירים בבאט לאדם, אלא אם צוין מחיר לקבוצה. הסימון <bdi>++</bdi> מציין תוספת שירות ומס. ״בזמן הבדיקה״ פירושו 30 בדצמבר 2026, בין 12:28 ל־14:00 בבנגקוק. המלאי משתנה ומקום מובטח רק אחרי אישור ההזמנה.</p>'
+  const fine = '<p class="fine">המחירים בבאט לאדם, אלא אם צוין מחיר לקבוצה. הסימון <bdi>++</bdi> מציין תוספת שירות ומס. ״בזמן הבדיקה״ פירושו 30 בדצמבר 2026, בין 12:28 ל־16:10 בבנגקוק. המלאי משתנה ומקום מובטח רק אחרי אישור ההזמנה.</p>'
   const half = '(max-width:820px) 100vw, 50vw'
 
   const layouts = {
@@ -121,7 +121,7 @@
 
     // A pier timetable under one wide view of the river.
     cruises:g => `<div class="cover"><figure>${photo('fleet','100vw',{first:true})}</figure><div class="wrap">${say()}</div></div>${stamp}
-      <div class="wrap board">${jump(g)}${g.items.map(e=>`<article class="sail" id="e${e.id}"><figure>${photo(e.photo,'(max-width:610px) 100vw, 340px')}</figure>${hours(e)}<header>${name(e)}</header>${price(e)}${copy(e)}${actions(e)}</article>`).join('')}
+      <div class="wrap board">${jump(g)}${g.items.map(e=>`<article class="sail" id="e${e.id}">${e.photo?`<figure>${photo(e.photo,'(max-width:610px) 100vw, 340px')}</figure>`:''}${hours(e)}<header>${name(e)}</header>${price(e)}${copy(e)}${actions(e)}</article>`).join('')}
       ${fine}</div><div class="aboard"><div class="wrap"><figure>${photo('deck','(max-width:820px) 100vw, 440px')}</figure>${sold(g)}</div></div>`,
 
     // Places ordered by the list, each led by its floor number.
