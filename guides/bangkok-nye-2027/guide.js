@@ -77,7 +77,7 @@
 
   /* ---------- parts every category page arranges in its own way ---------- */
   const date = '<p class="date"><time datetime="2026-12-31">יום חמישי · 31 בדצמבר 2026</time></p>'
-  const stamp = `<div class="wrap stamp"><img src="${root}../../shared/omri.jpg" width="44" height="44" alt=""><p><b>עמרי · Thailand As Is</b><span>עודכן ב־30.12.2026 · שעון בנגקוק</span></p></div>`
+  const stamp = `<div class="wrap stamp"><img src="${root}../../shared/omri.jpg" width="44" height="44" alt=""><p><b>עמרי · Thailand As Is</b><span>עודכן ב־31.12.2026 · שעון בנגקוק</span></p></div>`
   const say = title => `<div class="say">${date}<h1>${title||current.title}</h1><p class="lead">${current.intro}</p>${current.help?help(current.help,current.helpText):''}</div>`
   const time = e => `<span class="time">${e.arrival?'הגעה ':e.collection?'חלוקה ':''}<bdi>${ltr(e.time)}</bdi></span>`
   const price = e => `<strong class="price"><bdi>${e.price}</bdi></strong>`
@@ -99,7 +99,7 @@
   }
   const jump = g => `<nav class="jump" aria-label="דילוג למקום ברשימה">${g.items.map(e=>`<a href="#e${e.id}"><bdi>${e.name}</bdi><span><bdi>${e.price}</bdi></span></a>`).join('')}</nav>`
   const sold = g => g.sold?`<aside class="sold"><h2>מה כבר אזל?</h2><div>${ltr(g.sold)}${g.id==='cruises'?`<div class="actions">${action('boats','ללוח המוכר לפי ספינה')}<a class="help" href="${path('early')}#e99">לארוחות הערב על הנהר ${arrow}</a></div>`:''}</div></aside>`:''
-  const fine = '<p class="fine">המחירים בבאט לאדם, אלא אם צוין מחיר לקבוצה. הסימון <bdi>++</bdi> מציין תוספת שירות ומס. ״בזמן הבדיקה״ פירושו 30 בדצמבר 2026, בין 12:28 ל־17:51 בבנגקוק. המלאי משתנה ומקום מובטח רק אחרי אישור ההזמנה.</p>'
+  const fine = '<p class="fine">המחירים בבאט לאדם, אלא אם צוין מחיר לקבוצה. הסימון <bdi>++</bdi> מציין תוספת שירות ומס. ״בזמן הבדיקה״ פירושו 31 בדצמבר 2026, בין 14:19 ל־14:45 בבנגקוק. המלאי משתנה ומקום מובטח רק אחרי אישור ההזמנה.</p>'
   const half = '(max-width:820px) 100vw, 50vw'
 
   const layouts = {
@@ -126,12 +126,12 @@
 
     // Places ordered by the list, each led by its floor number.
     roofs:g => `<div class="cover"><figure>${photo('skybar',half,{first:true})}</figure>${say()}</div>${stamp}
-      <div class="wrap">${jump(g)}<div class="floors">${g.items.map(e=>`<article class="floor" id="e${e.id}"><figure>${photo(e.photo,'(max-width:820px) 100vw, 600px')}</figure>
+      <div class="wrap">${jump(g)}<div class="floors">${g.items.map(e=>`<article class="floor" id="e${e.id}">${e.photo?`<figure>${photo(e.photo,'(max-width:820px) 100vw, 600px')}</figure>`:''}
         <p class="storey"><span>קומה</span><bdi>${e.floor}</bdi></p><div>${name(e)}${facts(e)}${copy(e)}${actions(e)}</div></article>`).join('')}</div>${sold(g)}${fine}</div>`,
 
     // A club line-up. An event without a photo of its own venue shows no photo.
     parties:g => `<div class="cover"><figure class="club-scene">${photo('whiteparty','100vw',{first:true})}</figure><div class="wrap">${say()}</div></div>${stamp}
-      <div class="wrap">${jump(g)}<div class="lineup">${g.items.map(e=>`<article class="act" id="e${e.id}">${e.photo?`<figure>${photo(e.photo,'(max-width:610px) 100vw, 400px')}</figure>`:''}<header>${name(e)}</header><div class="door">${hours(e)}${price(e)}</div>${copy(e)}${actions(e)}</article>`).join('')}</div>${fine}</div>`,
+      <div class="wrap">${jump(g)}<div class="lineup">${g.items.map(e=>`<article class="act" id="e${e.id}">${e.photo?`<figure>${photo(e.photo,'(max-width:610px) 100vw, 400px')}</figure>`:''}<header>${name(e)}</header><div class="door">${hours(e)}${price(e)}</div>${copy(e)}${actions(e)}</article>`).join('')}</div>${sold(g)}${fine}</div>`,
 
     // A printed menu beside a laid table.
     dinner:g => `<div class="cover"><figure>${photo('table',half,{first:true})}</figure>${say()}</div>${stamp}
